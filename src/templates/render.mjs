@@ -154,7 +154,7 @@ ${header(cfg, { navCta: p.nav_cta !== false })}
 ${breadcrumbHtml(crumbs)}
 <h1>${p.h1}</h1>
 ${p.byline === false ? "" : `<p class="byline">By <a href="${cfg.author.path}">${esc(cfg.author.name)}</a> · Last reviewed ${fmtDate(modified)}</p>`}
-${p.body.trim()}
+${p.body.trim()}${/data-pdf=/.test(p.body) ? `\n<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}if(!w)return;e.preventDefault();location.href=d.href});</script>` : ""}
 ${p.faq && p.faq.length && !/class="faq"/.test(p.body) ? `<section class="faq"><h2>FAQ</h2>\n${p.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join("\n")}</section>` : ""}
 ${p.end_box ? p.end_box.trim() : ""}
 ${p.no_cta ? "" : ctaFree(cfg)}
