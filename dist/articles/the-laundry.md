@@ -78,7 +78,7 @@ Sources checked against the papers listed at the end of each guide.
 
 - [The bare-minimum ADHD cleaning day (for when it's all too much)](/articles/bare-minimum-cleaning-day.html)
 
-- [ADHD body doubling: why you can clean when someone's just there](/articles/body-doubling.html)
+- [ADHD body doubling: why you can clean when someone is nearby](/articles/body-doubling.html)
 
 Paid deck
 

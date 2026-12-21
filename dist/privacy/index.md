@@ -20,6 +20,8 @@ We use Vercel Web Analytics to count page views. It does not use cookies and doe
 
 When you click a button that takes you to Gumroad or to a download, the link passes through a short redirect page so we can count the click. That count records the page, the page you came from and your country. It does not record your IP address or anything that identifies you.
 
+If you arrive with campaign tags in the URL, the site keeps those tags in this browser tab's session storage so later pages, the optional email form, and checkout can keep the same source. That storage stays on your device, is not a cookie, and is cleared when the tab closes.
+
 ## Email
 
 Some download pages have an optional signup for the 7-day planner by email. The PDFs never need it. If you sign up, your email address is stored by [MailerLite](https://www.mailerlite.com/legal/privacy-policy), the service that sends the emails, under its own privacy policy. We use the address for those emails and the occasional new card, nothing else, and we never sell or share it. Every email has a one-click unsubscribe link, and if you write to us we will delete your address.

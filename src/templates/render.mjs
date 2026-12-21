@@ -88,9 +88,60 @@ const header = (cfg, { navCta = true } = {}) => `<header class="site"><a href="/
 <a href="${cfg.products.home_reset_page}" class="nav-deck">20-Card Deck</a>${navCta ? `
 <a href="${cfg.products.free_cards_page}" class="nav-cta">Free ADHD task cards</a>` : ""}
 </nav></header>`;
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "ttclid", "fbclid"];
+export const utmScript = `<script data-utm>(function(){
+var KEYS=${JSON.stringify(UTM_KEYS)},STORE="nt_first_touch";
+function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}catch(e){return {}}}
+function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
+var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
+KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
+function paidGumroad(u){return /gumroad\\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
+function decorate(href,placement){
+  try{
+    var u=new URL(href,location.origin),src=read();
+    var same=u.origin===location.origin, gum=/gumroad\\.com$/i.test(u.hostname);
+    if(!same&&!gum) return href;
+    KEYS.forEach(function(k){if(src[k]) u.searchParams.set(k,src[k])});
+    if(paidGumroad(u)){
+      u.searchParams.set("wanted","true");
+      if(!src.utm_content&&placement) u.searchParams.set("utm_content",placement);
+      if(!u.searchParams.get("utm_campaign")) u.searchParams.set("utm_campaign","home_reset");
+    }
+    return same?(u.pathname+u.search+u.hash):u.href;
+  }catch(e){return href}
+}
+function rewrite(){
+  document.querySelectorAll("a[href]").forEach(function(a){
+    var href=a.getAttribute("href");
+    if(!href||href.charAt(0)==="#"||href.indexOf("mailto:")===0||href.indexOf("javascript:")===0) return;
+    a.setAttribute("href",decorate(href,a.getAttribute("data-placement")));
+  });
+  var src=read();
+  document.querySelectorAll("form[data-signup]").forEach(function(f){
+    function set(name,val){var el=f.querySelector('[name="'+name+'"]');if(el) el.value=val||""}
+    set("fields[utm_source]",src.utm_source);
+    set("fields[utm_medium]",src.utm_medium);
+    set("fields[utm_campaign]",src.utm_campaign);
+    set("fields[utm_content]",src.utm_content);
+    set("fields[source]",src.utm_source);
+    set("fields[landing_page]",src.landing_page);
+    set("fields[signup_page]",location.pathname);
+  });
+}
+rewrite();
+document.addEventListener("click",function(e){
+  var link=e.target.closest("a[href]");
+  if(link) rewrite();
+  var a=e.target.closest("[data-event]");
+  if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}
+},true);
+})();</script>`;
+
 const footer = (cfg) => `<footer class="site"><p>${esc(cfg.brand)}. ${esc(cfg.tagline)}. Built from real ADHD discussions, not willpower. <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/guides/">All guides</a> · <a href="${cfg.products.free_cards_page}">Free cards</a> · <a href="/free-adhd-tools/">Free tools</a> · <a href="${cfg.products.home_reset_page}">The $19 deck</a> · <a href="https://www.instagram.com/neuro.tidy/">Instagram</a> · <a href="https://www.tiktok.com/@neuro.tidy">TikTok</a> · <a href="/privacy/">Privacy</a></p>
 <p class="small">Mara, Neurotidy · <a href="mailto:neurotidy@gmail.com">neurotidy@gmail.com</a> · Neurotidy (neurotidy.co) is not the NeuroTyde supplement.</p></footer>
-<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-event]");if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}});</script>
+${utmScript}
 </body>
 </html>`;
 
@@ -118,6 +169,13 @@ export const emailForm = (action, where) => {
 <input id="${id}" type="email" name="fields[email]" autocomplete="email" required spellcheck="false">
 <input type="hidden" name="ml-submit" value="1">
 <input type="hidden" name="anticsrf" value="true">
+<input type="hidden" name="fields[utm_source]" value="">
+<input type="hidden" name="fields[utm_medium]" value="">
+<input type="hidden" name="fields[utm_campaign]" value="">
+<input type="hidden" name="fields[utm_content]" value="">
+<input type="hidden" name="fields[source]" value="">
+<input type="hidden" name="fields[landing_page]" value="">
+<input type="hidden" name="fields[signup_page]" value="">
 <button class="button" type="submit" data-event="email_signup_${attr(where)}">Send me day 1</button>
 </div>
 <p class="small">Optional: the PDF above stays a direct download. We use your email for these emails and the occasional new card, nothing else. MailerLite stores it for us. <a href="/privacy/">Privacy</a>.</p>
@@ -153,11 +211,13 @@ const UPSELL_PATHS = new Set([
   "/adhd-mess-types/",
 ]);
 
+const PREVIEW_TITLES = ["Micro-Load", "The Launchpad", "The 1st-Gear Trick"];
 export function deckGallery(cards) {
   if (!cards?.length) return "";
+  const preview = PREVIEW_TITLES.map((title) => cards.find((c) => c.title === title)).filter((c) => c?.steps?.length && c.badday);
   return `<section class="deck-gallery" id="cards">
 <h2>All 20 cards</h2>
-<p>Every card in the ADHD Home Reset, with the room it lives in and the job it covers. The five free cards use the same layout. Full printable steps ship in the PDF after purchase.</p>
+<p>Every card in the ADHD Home Reset, with the room it lives in and the job it covers. Three cards from the deck are shown in full below. The other cards use the same layout: the real time, three or four steps, and a bad-day line.</p>
 <div class="deck-grid">
 ${cards.map((c) => `<article class="taskcard deck-card">
 <p class="deck-cat">${esc(c.category)}</p>
@@ -166,7 +226,20 @@ ${cards.map((c) => `<article class="taskcard deck-card">
 <p>${esc(c.summary)}</p>
 </article>`).join("\n")}
 </div>
-</section>`;
+</section>
+${preview.length ? `<section class="deck-preview" id="inside">
+<h2>Inside the kit</h2>
+<p>These three paid cards are printed here in full, with the steps and the bad-day line, so you can see the layout before you buy.</p>
+${preview.map((c) => `<article class="taskcard">
+<p class="deck-cat">${esc(c.category)}</p>
+<h3>${esc(c.title)}</h3>
+<p class="truth">${esc(c.time)}</p>
+<ol>
+${c.steps.map((s) => `<li>${esc(s)}</li>`).join("\n")}
+</ol>
+<p class="badday"><b>Bad day:</b> ${esc(c.badday)}</p>
+</article>`).join("\n")}
+</section>` : ""}`;
 }
 
 // First-screen offer on guides (section 4 #5): right after the lede, through counted /go/ stubs.
@@ -297,7 +370,7 @@ ${header(cfg)}
 
 <aside class="cta" id="quiz" style="max-width:720px;margin:8px auto 0;">
 <h2>What's your ADHD mess type?</h2>
-<p>Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60-second quiz and get the one reset card your brain needs first. All four are valid, none of them mean you are lazy.</p>
+<p>Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60-second quiz and get the one reset card your brain needs first. All four are valid, and none of them is a character verdict.</p>
 <a class="button" href="/quiz.html">Take the free quiz</a> <a class="button secondary" href="/adhd-mess-types/">Read about the four types</a>
 <p style="margin:10px 0 0;font-size:.95rem">Read your type straight away: <a href="/adhd-mess-types/doom-piler/">Doom Piler</a>, <a href="/adhd-mess-types/floordrobe-keeper/">Floordrobe Keeper</a>, <a href="/adhd-mess-types/out-of-sight-out-of-mind/">Out of Sight, Out of Mind</a>, <a href="/adhd-mess-types/churn-and-burn/">Churn and Burn</a>.</p></aside>
 

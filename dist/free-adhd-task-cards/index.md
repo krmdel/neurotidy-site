@@ -72,7 +72,7 @@ Clutter. One pile takes about 10 minutes with 4 boxes.
 
 - Four boxes: Trash, Belongs elsewhere, Needs a decision, Keep here.
 
-- Sort mechanically. No verdicts today, just addresses.
+- Sort mechanically. No verdicts today, only addresses.
 
 - Timer ends, you're allowed to stop. The decision box waits for a body double.
 

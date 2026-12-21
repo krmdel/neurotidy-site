@@ -82,11 +82,11 @@ Sources checked against the papers listed at the end of each guide.
 
 ## Related guides
 
-- [ADHD body doubling: why you can clean when someone's just there](/articles/body-doubling.html)
+- [ADHD body doubling: why you can clean when someone is nearby](/articles/body-doubling.html)
 
 - [ADHD time blindness: why cleaning feels like forever](/articles/time-blindness.html)
 
-- [Best time to do chores on ADHD meds: find your easy window](/articles/the-meds-window.html)
+- [Best time to do chores on ADHD meds: find your usable window](/articles/the-meds-window.html)
 
 - [Low-energy ADHD cleaning list: 6 tasks for bad brain days](/articles/low-energy-adhd-cleaning-list.html)
 

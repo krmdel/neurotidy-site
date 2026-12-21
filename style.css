@@ -146,7 +146,8 @@ a.cite:hover{color:var(--accent)}
 .buy-top{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .offer-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
 .offer-facts span{background:var(--soft);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}
-.deck-gallery{margin:28px 0}
+.deck-gallery,.deck-preview{margin:28px 0}
+.deck-preview .taskcard h3{margin:0 0 6px;font-size:18px}
 .deck-grid{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:620px){.deck-grid{grid-template-columns:1fr 1fr}}
 .deck-card{margin:0}

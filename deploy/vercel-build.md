@@ -11,6 +11,7 @@ TikTok bios under 1,000 followers cannot carry a clickable link, so the bio text
 - `/tt` → `/go/tt.html` (TikTok bio, then `/free-adhd-task-cards/` with `utm_source=tiktok&utm_medium=bio`)
 - `/ig` → `/go/ig.html` (Instagram bio, same page, `utm_source=instagram&utm_medium=bio`)
 - `/cards` → `/go/cards.html` (counted download hop, then the free-cards next-step page; the PDF itself stays a direct file)
-- `/deck` → `/go/reset.html`
+- `/deck` → `/go/deck.html`
+- `/free` and `/free/` → `/free-adhd-task-cards/`
 
 Test started 2026-08-30 with the TikTok bio "free ADHD task cards → neurotidy.co/tt"; read `/go/tt.html` pageviews in the weekly funnel report.

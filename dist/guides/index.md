@@ -14,7 +14,7 @@ These are all 21 Neurotidy guides to cleaning with ADHD, grouped by the room the
 
 - [The ADHD cleaning checklist that actually works (room by room)](/articles/adhd-cleaning-checklist.html)An ADHD cleaning checklist works when every line is one physical action, takes under five minutes, and is written down. Room by room version inside.
 
-- [ADHD body doubling: why you can clean when someone's just there](/articles/body-doubling.html)Body doubling means doing a task while someone else is simply present, and for ADHD brains that presence makes starting to clean dramatically easier.
+- [ADHD body doubling: why you can clean when someone is nearby](/articles/body-doubling.html)Body doubling means doing a task while someone else is present, and for ADHD brains that presence makes starting to clean much more workable.
 
 - [An ADHD cleaning schedule that actually sticks](/articles/adhd-cleaning-schedule-that-sticks.html)An ADHD cleaning schedule that actually sticks is short, anchored to habits you already have, and has a bad-day line. How to build one you keep running.
 
@@ -30,7 +30,7 @@ These are all 21 Neurotidy guides to cleaning with ADHD, grouped by the room the
 
 - [Cleaning paralysis and ADHD: why you freeze and how to start](/articles/cleaning-paralysis.html)Cleaning paralysis is wanting to clean but not being able to start. With ADHD it is a task initiation problem, not laziness. Here is the tiny first step.
 
-- [Best time to do chores on ADHD meds: find your easy window](/articles/the-meds-window.html)If you take ADHD medication, there is often a stretch of the day when starting chores feels easier. How to spot it and fit a five-minute reset inside.
+- [Best time to do chores on ADHD meds: find your usable window](/articles/the-meds-window.html)If you take ADHD medication, there is often a stretch of the day when starting chores feels easier. How to spot it and fit a five-minute reset inside.
 
 - [ADHD object permanence: why out of sight is out of mind](/articles/adhd-object-permanence-cleaning.html)ADHD object permanence and cleaning: why out of sight is out of mind, what research actually calls it (working memory), and the visible-storage fix.
 

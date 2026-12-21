@@ -111,6 +111,54 @@
 </main>
 <footer class="site"><p>Neurotidy. 5-minute reset systems for ADHD homes. Built from real ADHD discussions, not willpower. <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/guides/">All guides</a> · <a href="/free-adhd-task-cards/">Free cards</a> · <a href="/free-adhd-tools/">Free tools</a> · <a href="/adhd-home-reset/">The $19 deck</a> · <a href="https://www.instagram.com/neuro.tidy/">Instagram</a> · <a href="https://www.tiktok.com/@neuro.tidy">TikTok</a> · <a href="/privacy/">Privacy</a></p>
 <p class="small">Mara, Neurotidy · <a href="mailto:neurotidy@gmail.com">neurotidy@gmail.com</a> · Neurotidy (neurotidy.co) is not the NeuroTyde supplement.</p></footer>
-<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-event]");if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}});</script>
+<script data-utm>(function(){
+var KEYS=["utm_source","utm_medium","utm_campaign","utm_content","ttclid","fbclid"],STORE="nt_first_touch";
+function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}catch(e){return {}}}
+function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
+var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
+KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
+function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
+function decorate(href,placement){
+  try{
+    var u=new URL(href,location.origin),src=read();
+    var same=u.origin===location.origin, gum=/gumroad\.com$/i.test(u.hostname);
+    if(!same&&!gum) return href;
+    KEYS.forEach(function(k){if(src[k]) u.searchParams.set(k,src[k])});
+    if(paidGumroad(u)){
+      u.searchParams.set("wanted","true");
+      if(!src.utm_content&&placement) u.searchParams.set("utm_content",placement);
+      if(!u.searchParams.get("utm_campaign")) u.searchParams.set("utm_campaign","home_reset");
+    }
+    return same?(u.pathname+u.search+u.hash):u.href;
+  }catch(e){return href}
+}
+function rewrite(){
+  document.querySelectorAll("a[href]").forEach(function(a){
+    var href=a.getAttribute("href");
+    if(!href||href.charAt(0)==="#"||href.indexOf("mailto:")===0||href.indexOf("javascript:")===0) return;
+    a.setAttribute("href",decorate(href,a.getAttribute("data-placement")));
+  });
+  var src=read();
+  document.querySelectorAll("form[data-signup]").forEach(function(f){
+    function set(name,val){var el=f.querySelector('[name="'+name+'"]');if(el) el.value=val||""}
+    set("fields[utm_source]",src.utm_source);
+    set("fields[utm_medium]",src.utm_medium);
+    set("fields[utm_campaign]",src.utm_campaign);
+    set("fields[utm_content]",src.utm_content);
+    set("fields[source]",src.utm_source);
+    set("fields[landing_page]",src.landing_page);
+    set("fields[signup_page]",location.pathname);
+  });
+}
+rewrite();
+document.addEventListener("click",function(e){
+  var link=e.target.closest("a[href]");
+  if(link) rewrite();
+  var a=e.target.closest("[data-event]");
+  if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}
+},true);
+})();</script>
 </body>
 </html>
