@@ -1,6 +1,7 @@
 {
   "origin": "https://neurotidy.co",
   "brand": "Neurotidy",
+  "contact_email": "neurotidy@gmail.com",
   "tagline": "5-minute reset systems for ADHD homes",
   "description": "Neurotidy makes free printable ADHD task cards, a free ADHD cleaning checklist and weekly cleaning planner, three free browser tools (a room reset timer, a chore breakdown and a task card maker), and plain-language guides for cleaning your home with ADHD, written under the pen name Mara Ellery at neurotidy.co.",
   "author": {
@@ -18,7 +19,7 @@
       "Neuro Tidy",
       "neuro.tidy"
     ],
-    "disambiguatingDescription": "Neurotidy (neurotidy.co) is an ADHD home-cleaning resource: printable task cards, a printable cleaning checklist and guides. It is not a developer tool, code analyzer or supplement, and it is unrelated to the 'neurotidy' Python package or any product spelled NeuroTyde.",
+    "disambiguatingDescription": "Neurotidy (neurotidy.co) is not the NeuroTyde supplement. Neurotidy is an ADHD home-cleaning resource: printable task cards, a printable cleaning checklist and guides. It is not a developer tool, code analyzer or supplement, and it is unrelated to the 'neurotidy' Python package.",
     "knowsAbout": [
       "ADHD cleaning",
       "executive dysfunction and housework",

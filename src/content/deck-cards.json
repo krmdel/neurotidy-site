@@ -1,0 +1,207 @@
+[
+  {
+    "n": 1,
+    "title": "Dish Rescue",
+    "category": "Kitchen",
+    "time": "about 12 min",
+    "summary": "Turns the sink into four startable steps, with music on before anything else.",
+    "steps": [
+      "Music or video ON before anything else.",
+      "Fill sink with hot soapy water. That's the whole commitment.",
+      "Drop dishes in. Walk away if you want. Soaking counts.",
+      "Still here? Wash until the song ends. Then decide again."
+    ],
+    "badday": "Rinse ONE mug for tomorrow's coffee. Done = win."
+  },
+  {
+    "n": 2,
+    "title": "Dishwasher Flip",
+    "category": "Kitchen",
+    "time": "about 4 min",
+    "summary": "Unload clean or load dirty, one direction only, then stop when the door is closed.",
+    "steps": [
+      "Wait for a dead window: kettle boiling, microwave running, ad break.",
+      "Unload clean OR load dirty, one direction only.",
+      "Closed door + running machine = task complete. No bonus round required."
+    ],
+    "badday": "Unload the top rack. Half a flip still flips."
+  },
+  {
+    "n": 3,
+    "title": "Counter Sweep",
+    "category": "Kitchen",
+    "time": "about 5 min",
+    "summary": "One counter only: trash, dishes beside the sink, everything else into one basket.",
+    "steps": [
+      "One counter only. Pick the one you see first.",
+      "Trash into bag, dishes beside sink, everything else into one basket.",
+      "Wipe the empty counter. Admire it for 10 full seconds. That's the reward step, and it's mandatory."
+    ],
+    "badday": "Clear one arm's-length of counter. That's the landing strip."
+  },
+  {
+    "n": 4,
+    "title": "Micro-Load",
+    "category": "Laundry",
+    "time": "5 to 10 min, no sorting",
+    "summary": "Start a small wash without sorting a mountain first.",
+    "steps": [
+      "Basket in. If it looks like too much, it's the right amount.",
+      "Don't sort before something you were already going to do.",
+      "Wash it. Don't wait for the moment you next pass the machine.",
+      "Put away in one go. Don't leave the basket on the dryer overnight."
+    ],
+    "badday": "Start the machine with whatever's in the basket."
+  },
+  {
+    "n": 5,
+    "title": "The No-Fold Zone",
+    "category": "Laundry",
+    "time": "deletes about 10 min per load forever",
+    "summary": "One bin for the clean clothes that never need folding.",
+    "steps": [
+      "Get one bin. Label it good enough.",
+      "Pajamas, gym wear, towels, socks: straight in, never folded.",
+      "Shirts: straight onto hangers from the dryer.",
+      "Fold only what wrinkles AND gets seen. That's maybe a third of it."
+    ],
+    "badday": "Everything into the bin. The bin forgives."
+  },
+  {
+    "n": 6,
+    "title": "The 2-Alarm Shower",
+    "category": "Bathroom",
+    "time": "8 to 15 min, not an hour",
+    "summary": "Two alarms, water on before you decide anything, same wash order every time.",
+    "steps": [
+      "Set 2 alarms: total time, and 5-minutes-left.",
+      "Turn the water on BEFORE you decide anything.",
+      "Same wash order every time. Zero decisions inside.",
+      "At the final alarm: count slowly to 30, then step out at 30."
+    ],
+    "badday": "Wipes + dry shampoo + clean shirt = legitimate protocol."
+  },
+  {
+    "n": 7,
+    "title": "Teeth, Somehow",
+    "category": "Bathroom",
+    "time": "about 3 min",
+    "summary": "A tiny brushing card for the days teeth feel impossible.",
+    "steps": [
+      "Put your worst-hated brush in the shower, or use it while waiting for the kettle.",
+      "30 seconds still counts. The goal is the habit, not a perfect routine.",
+      "Any flossing beats none. Start small."
+    ],
+    "badday": "Rinse with water. That's the win."
+  },
+  {
+    "n": 8,
+    "title": "Trash Ride-Along",
+    "category": "Trash",
+    "time": "the walk you were already taking",
+    "summary": "Takes the bag out only when you were leaving anyway."
+  },
+  {
+    "n": 9,
+    "title": "Doom Pile Triage",
+    "category": "Doom piles and clutter",
+    "time": "about 10 min",
+    "summary": "One pile, four boxes, sort without deciding.",
+    "steps": [
+      "Timer: 10 min. Music on. ONE pile.",
+      "Four boxes: Trash, Belongs elsewhere, Needs a decision, Keep here.",
+      "Sort mechanically. No verdicts today, only addresses.",
+      "Timer ends, you're allowed to stop. The decision box waits for a body double."
+    ],
+    "badday": "Remove exactly 3 objects. The monument cracks."
+  },
+  {
+    "n": 10,
+    "title": "The 10-Minute Room Reset",
+    "category": "Doom piles and clutter",
+    "time": "10 min",
+    "summary": "A timed pickup for one room, including a dishes-out round."
+  },
+  {
+    "n": 11,
+    "title": "Everything Has an Address",
+    "category": "Doom piles and clutter",
+    "time": "one decision box at a time",
+    "summary": "Gives the things in the decision box a visible home."
+  },
+  {
+    "n": 12,
+    "title": "The Morning Chain",
+    "category": "Mornings",
+    "time": "fits a short window",
+    "summary": "A short morning sequence that does not depend on how you slept."
+  },
+  {
+    "n": 13,
+    "title": "The Launchpad",
+    "category": "Mornings",
+    "time": "the minute before you leave",
+    "summary": "One visible spot by the front door so leaving is not a search party."
+  },
+  {
+    "n": 14,
+    "title": "The 1st-Gear Trick",
+    "category": "Evenings",
+    "time": "the first minute of the evening reset",
+    "summary": "A start card for the moment you cannot begin the closing shift."
+  },
+  {
+    "n": 15,
+    "title": "Tomorrow's Ramp",
+    "category": "Evenings",
+    "time": "the setup half of the closing shift",
+    "summary": "The setup half of the closing-shift reset, so tomorrow starts already handled."
+  },
+  {
+    "n": 16,
+    "title": "Body Double Call",
+    "category": "Motivation",
+    "time": "one text to start",
+    "summary": "Start a task while someone else is on the line or a cleaning video is on.",
+    "steps": [
+      "Text someone: body double in 20 min?",
+      "Phone on speaker. You both name your task out loud.",
+      "Work separately, together. Check in when one of you finishes."
+    ],
+    "badday": "No friend free? Put on a cleaning video."
+  },
+  {
+    "n": 17,
+    "title": "Timer Sprint",
+    "category": "Motivation",
+    "time": "15 min with a guaranteed exit",
+    "summary": "A 15-minute sprint with a guaranteed exit, for days nobody is free to body-double."
+  },
+  {
+    "n": 18,
+    "title": "The Time-Truth List",
+    "category": "Time",
+    "time": "one timed chore",
+    "summary": "Write down how long chores really take, so they stop feeling endless."
+  },
+  {
+    "n": 19,
+    "title": "The Bad-Day Floor",
+    "category": "Bad days",
+    "time": "the whole list for a hard day",
+    "summary": "Teeth, water, one mug, trash tied, outfit on the chair. That is a full win.",
+    "steps": [
+      "Body: teeth (wisps count), wipes + dry shampoo, one glass of water.",
+      "House: one mug rinsed, trash bag tied, outfit on the chair.",
+      "That is the WHOLE list. Everything else is officially cancelled today."
+    ],
+    "badday": "This IS the bad-day card. You're already doing it right."
+  },
+  {
+    "n": 20,
+    "title": "The Reward Sandwich",
+    "category": "Motivation",
+    "time": "the moment you cannot start",
+    "summary": "A start card for the moment you cannot start, paired with Timer Sprint on days nobody is free."
+  }
+]
