@@ -73,7 +73,8 @@ const loadDir = (dir, kind) => readdirSync(dir).filter((f) => f.endsWith(".json"
 const articles = loadDir(path.join(SRC, "content/articles"), "article").sort((a, b) => a.published.localeCompare(b.published) || a.slug.localeCompare(b.slug));
 // Normal build: drafts were never loaded (so a link to one fails validation below). Preview: drafts render noindex.
 const pages = loadDir(path.join(SRC, "content/pages"), "page").map((p) => (draftPaths.has(p.path) ? { ...p, noindex: true, draft: true } : p));
-const listed = pages.filter((p) => !p.draft);
+// noindex pages (post-download next steps) ship, but stay out of the sitemap, feed-adjacent lists and llms files.
+const listed = pages.filter((p) => !p.draft && !p.noindex);
 const byslug = Object.fromEntries(articles.map((a) => [a.slug, a]));
 
 // ---- validate content contracts (fail the build, never ship a broken link or an unverified citation)
@@ -124,7 +125,7 @@ for (const p of pages) {
     if (!existsSync(from)) fail(`page ${p.name} file ${src} not found`);
     write(out.startsWith("/") ? out.slice(1) : `${p.path.slice(1)}${out}`, readFileSync(from));
   }
-  if (!p.draft) entries.push({ path: p.path, modified: p.modified, modified_at: p.modified_at });
+  if (!p.draft && !p.noindex) entries.push({ path: p.path, modified: p.modified, modified_at: p.modified_at });
 }
 const guidesMod = articles.map((a) => a.modified).sort().at(-1);
 const guidesModAt = articles.map((a) => a.modified_at).sort().at(-1);

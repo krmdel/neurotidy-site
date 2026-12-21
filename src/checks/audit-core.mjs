@@ -122,6 +122,8 @@ export function analyzeHtml(html, url, ctx) {
     if (!/src=/.test(attrs) && /\bdata-tool\b/.test(attrs)) continue;
     // Email signup (render.mjs emailForm): the form is plain HTML and posts without JS; the script only keeps the reader on the page.
     if (!/src=/.test(attrs) && /\bdata-signup\b/.test(attrs)) continue;
+    // Post-download bridge: the link still points at the direct PDF. The script opens that file and continues to the counted next-step hop.
+    if (!/src=/.test(attrs) && /\bdata-download\b/.test(attrs)) continue;
     issues.push(issue("unexpected-script", attrs.trim().slice(0, 80)));
   }
   if (words < 150) issues.push(issue("nonjs-visible-words-low", `${words}`));
