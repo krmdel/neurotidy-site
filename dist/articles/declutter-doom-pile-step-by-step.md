@@ -80,7 +80,7 @@ Sources checked against the papers listed at the end of each guide.
 
 - [ADHD object permanence: why out of sight is out of mind](/articles/adhd-object-permanence-cleaning.html)
 
-- [ADHD body doubling: why you can clean when someone's just there](/articles/body-doubling.html)
+- [ADHD body doubling: why you can clean when someone is nearby](/articles/body-doubling.html)
 
 Paid deck
 

@@ -604,7 +604,7 @@ Sources:
 - Willcutt EG, Doyle AE, Nigg JT, Faraone SV, Pennington BF (2005). Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review. Biological Psychiatry, 57(11), 1336-1346. https://doi.org/10.1016/j.biopsych.2005.02.006
 
 
-## ADHD body doubling: why you can clean when someone's just there
+## ADHD body doubling: why you can clean when someone is nearby
 URL: https://neurotidy.co/articles/body-doubling.html
 Published: 2026-07-31 · Updated: 2026-12-21
 Author: Mara Ellery (pen name of the founder)
@@ -874,7 +874,7 @@ Sources:
 - Volkow ND, Wang GJ, Kollins SH, et al. (2009). Evaluating dopamine reward pathway in ADHD: clinical implications. JAMA, 302(10), 1084-1091. https://doi.org/10.1001/jama.2009.1308
 
 
-## Best time to do chores on ADHD meds: find your easy window
+## Best time to do chores on ADHD meds: find your usable window
 URL: https://neurotidy.co/articles/the-meds-window.html
 Published: 2026-07-31 · Updated: 2026-12-21
 Author: Mara Ellery (pen name of the founder)
@@ -1544,7 +1544,7 @@ GuideNoYes: why routines fail, 5 levers, 6 room playbooks
 Bad-day version on every cardYesYes
 Price$0, direct PDF$19 once, instant PDF, no subscription
 
-If you have not tried the format yet, start with the free five or one of the free tools. They use the same card format. If those help and you want the everyday rooms covered, the $19 deck is the next step.
+30-day refund if the cards do not help: reply to your receipt.
 
 How to use it
 
@@ -2140,7 +2140,7 @@ Timer: 10 min. Music on. ONE pile.
 
 Four boxes: Trash, Belongs elsewhere, Needs a decision, Keep here.
 
-Sort mechanically. No verdicts today, just addresses.
+Sort mechanically. No verdicts today, only addresses.
 
 Timer ends, you're allowed to stop. The decision box waits for a body double.
 
@@ -2257,6 +2257,8 @@ Page counts
 We use Vercel Web Analytics to count page views. It does not use cookies and does not identify you. We see totals such as how many people opened a guide, which site sent them and which country they were in, never who they are.
 
 When you click a button that takes you to Gumroad or to a download, the link passes through a short redirect page so we can count the click. That count records the page, the page you came from and your country. It does not record your IP address or anything that identifies you.
+
+If you arrive with campaign tags in the URL, the site keeps those tags in this browser tab's session storage so later pages, the optional email form, and checkout can keep the same source. That storage stays on your device, is not a cookie, and is cleared when the tab closes.
 
 Email
 

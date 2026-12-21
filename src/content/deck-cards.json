@@ -141,14 +141,26 @@
     "title": "The Launchpad",
     "category": "Mornings",
     "time": "the minute before you leave",
-    "summary": "One visible spot by the front door so leaving is not a search party."
+    "summary": "One visible spot by the front door so leaving is not a search party.",
+    "steps": [
+      "One spot by the door: bowl or tray. A fixed address for keys, wallet, badge.",
+      "Tonight: keys, wallet, bag, meds, headphones go on the launchpad.",
+      "Leaving means grabbing everything from ONE place. Out-of-sight pockets are where keys go missing."
+    ],
+    "badday": "Keys only. Future-you says thanks."
   },
   {
     "n": 14,
     "title": "The 1st-Gear Trick",
     "category": "Evenings",
     "time": "the first minute of the evening reset",
-    "summary": "A start card for the moment you cannot begin the closing shift."
+    "summary": "A start card for the moment you cannot begin the closing shift.",
+    "steps": [
+      "On the couch? Do not get up yet. Picture getting up and cleaning one thing, on a loop.",
+      "At some point your body goes. Momentum does the rest.",
+      "One thing is 1st gear. Shifting to 2nd takes less effort than stopping."
+    ],
+    "badday": "Stay in 1st gear: one thing, then couch with honor."
   },
   {
     "n": 15,

@@ -78,7 +78,7 @@ Sources checked against the papers listed at the end of each guide.
 
 - [Doom pile vs hoarding: the difference, and the numbers behind it](/articles/doom-pile-vs-hoarding.html)
 
-- [ADHD body doubling: why you can clean when someone's just there](/articles/body-doubling.html)
+- [ADHD body doubling: why you can clean when someone is nearby](/articles/body-doubling.html)
 
 - [Cleaning paralysis and ADHD: why you freeze and how to start](/articles/cleaning-paralysis.html)
 

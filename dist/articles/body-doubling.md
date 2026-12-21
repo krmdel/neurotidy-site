@@ -1,10 +1,10 @@
-# ADHD body doubling: why you can clean when someone's just there
+# ADHD body doubling: why you can clean when someone is nearby
 
 Canonical URL: https://neurotidy.co/articles/body-doubling.html
 
-[Home](/) › [Guides](/guides/) › ADHD body doubling: why you can clean when someone's just there
+[Home](/) › [Guides](/guides/) › ADHD body doubling: why you can clean when someone is nearby
 
-# Why you can suddenly clean when someone else is just there (ADHD body doubling)
+# Why you can suddenly clean when someone else is nearby (ADHD body doubling)
 
 Written by [Mara Ellery](/about/) · Published 31 July 2026 · Last reviewed 21 December 2026
 

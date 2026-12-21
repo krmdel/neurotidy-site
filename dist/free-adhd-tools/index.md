@@ -30,7 +30,7 @@ Yes. All three run in your browser with no account, no email and no trial. Nothi
 
 ### Which tool should I use first?
 
-If you are standing in a messy room, use the room reset timer. If one specific chore keeps getting skipped, use the chore breakdown. If you already know the steps and just keep forgetting them, make a card with the task card maker and tape it where the job happens.
+If you are standing in a messy room, use the room reset timer. If one specific chore keeps getting skipped, use the chore breakdown. If you already know the steps and keep forgetting them, make a card with the task card maker and tape it where the job happens.
 
 ### Do they work on a phone?
 

@@ -1,8 +1,8 @@
-# Best time to do chores on ADHD meds: find your easy window
+# Best time to do chores on ADHD meds: find your usable window
 
 Canonical URL: https://neurotidy.co/articles/the-meds-window.html
 
-[Home](/) › [Guides](/guides/) › Best time to do chores on ADHD meds: find your easy window
+[Home](/) › [Guides](/guides/) › Best time to do chores on ADHD meds: find your usable window
 
 # The meds window: timing chores to when your ADHD brain shows up
 

@@ -16,7 +16,7 @@ Five ready-to-print cards that turn "clean the kitchen" into steps your brain ca
 
 ## What's your ADHD mess type?
 
-Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60-second quiz and get the one reset card your brain needs first. All four are valid, none of them mean you are lazy.
+Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60-second quiz and get the one reset card your brain needs first. All four are valid, and none of them is a character verdict.
 
 [Take the free quiz](/quiz.html) [Read about the four types](/adhd-mess-types/)
 
@@ -47,9 +47,9 @@ Start here
 [ADHD laundry: why the clean pile never gets foldedADHD laundry folding is the hard part, not the washing. Here's why the clean basket sits for a week, and five ways to actually get clothes put away.](/articles/the-laundry.html)
 [ADHD time blindness: why cleaning feels like foreverYou avoid the kitchen because it feels like an hour. ADHD time blindness makes cleaning feel huge, but time it once and it's six minutes, not willpower.](/articles/time-blindness.html)
 [The ADHD cleaning checklist that actually works (room by room)An ADHD cleaning checklist works when every line is one physical action, takes under five minutes, and is written down. Room by room version inside.](/articles/adhd-cleaning-checklist.html)
-[ADHD body doubling: why you can clean when someone's just thereBody doubling means doing a task while someone else is simply present, and for ADHD brains that presence makes starting to clean dramatically easier.](/articles/body-doubling.html)
+[ADHD body doubling: why you can clean when someone is nearbyBody doubling means doing a task while someone else is present, and for ADHD brains that presence makes starting to clean much more workable.](/articles/body-doubling.html)
 [Doom pile vs hoarding: the difference, and the numbers behind itA doom pile is deferred decisions. Hoarding disorder is different: one clinic study found about 20% of ADHD adults had real symptoms, versus 2% of others.](/articles/doom-pile-vs-hoarding.html)
-[Best time to do chores on ADHD meds: find your easy windowIf you take ADHD medication, there is often a stretch of the day when starting chores feels easier. How to spot it and fit a five-minute reset inside.](/articles/the-meds-window.html)
+[Best time to do chores on ADHD meds: find your usable windowIf you take ADHD medication, there is often a stretch of the day when starting chores feels easier. How to spot it and fit a five-minute reset inside.](/articles/the-meds-window.html)
 [ADHD bathroom cleaning: a 5-minute reset that gets doneAn ADHD bathroom cleaning routine that gets done: five minutes in a fixed order, right after your shower. Counter, sink, mirror, toilet, floor, out.](/articles/adhd-bathroom-reset.html)
 [An ADHD cleaning schedule that actually sticksAn ADHD cleaning schedule that actually sticks is short, anchored to habits you already have, and has a bad-day line. How to build one you keep running.](/articles/adhd-cleaning-schedule-that-sticks.html)
 [The bare-minimum ADHD cleaning day (for when it's all too much)A bare minimum ADHD cleaning routine for when everything is too much: three anchor moments, ten minutes total, no deep clean. Enough to hold the line.](/articles/bare-minimum-cleaning-day.html)

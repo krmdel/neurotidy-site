@@ -84,7 +84,7 @@ Sources checked against the papers listed at the end of each guide.
 
 - [The bare-minimum ADHD cleaning day (for when it's all too much)](/articles/bare-minimum-cleaning-day.html)
 
-- [Best time to do chores on ADHD meds: find your easy window](/articles/the-meds-window.html)
+- [Best time to do chores on ADHD meds: find your usable window](/articles/the-meds-window.html)
 
 Paid deck
 

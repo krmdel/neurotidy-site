@@ -12,8 +12,12 @@
       "a": "Digital. You get print-ready PDFs on Gumroad the moment you pay. Print at home or at a print shop, as many times as you want, on plain paper or cardstock."
     },
     {
+      "q": "Will I actually use these?",
+      "a": "Start with one card in one room. The card stays where the task happens, so you read one line and do one line instead of remembering a list. Unused cards are a menu, not a backlog."
+    },
+    {
       "q": "What if the cards do not fit how my brain works?",
-      "a": "If you buy the deck and the cards don't help, there is a 30-day refund: reply to your receipt. If you would rather check the format first, the free five use the same layout, so you know before you spend anything."
+      "a": "If you buy the deck and the cards do not help, there is a 30-day refund: reply to your receipt. The 30-day refund is there so you can try the cards in your own home before deciding."
     },
     {
       "q": "Do I need an ADHD diagnosis to use it?",
@@ -62,5 +66,5 @@
   "og_image": "/images/og-deck.jpg",
   "no_cta": true,
   "nav_cta": false,
-  "end_box": "<aside class=\"buybox\"><h2>Ready for the full deck?</h2>\n<p>$19 once. 20 cards + guide. Instant PDF.</p>\n<p><a class=\"button\" href=\"/go/reset-end.html\" data-event=\"click_gumroad_19_end\">Get the ADHD Home Reset</a></p>\n<p class=\"refund-badge\">30-day refund if the cards do not help: reply to your receipt.</p></aside>"
+  "end_box": "<aside class=\"buybox\"><h2>Ready for the full deck?</h2>\n<p>$19 once. 20 cards + guide. Instant PDF.</p>\n<p><a class=\"button\" href=\"https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&amp;utm_source=site&amp;utm_medium=product_page_end&amp;utm_campaign=home_reset\" data-event=\"click_gumroad_19_end\" data-placement=\"product_page_end\">Get the ADHD Home Reset</a></p>\n<p class=\"refund-badge\">30-day refund if the cards do not help: reply to your receipt.</p></aside>"
 }

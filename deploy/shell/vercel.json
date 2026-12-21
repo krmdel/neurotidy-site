@@ -2,6 +2,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/free",
+      "destination": "/free-adhd-task-cards/",
+      "permanent": true
+    },
+    {
+      "source": "/free/",
+      "destination": "/free-adhd-task-cards/",
+      "permanent": true
+    },
+    {
       "source": "/tt",
       "destination": "/go/tt.html",
       "permanent": false

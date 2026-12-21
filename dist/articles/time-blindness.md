@@ -74,7 +74,7 @@ Sources checked against the papers listed at the end of each guide.
 
 - [The 5-minute ADHD evening cleaning reset (closing-shift method)](/articles/the-reset.html)
 
-- [Best time to do chores on ADHD meds: find your easy window](/articles/the-meds-window.html)
+- [Best time to do chores on ADHD meds: find your usable window](/articles/the-meds-window.html)
 
 - [Cleaning paralysis and ADHD: why you freeze and how to start](/articles/cleaning-paralysis.html)
 

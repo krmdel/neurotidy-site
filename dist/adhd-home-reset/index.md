@@ -10,7 +10,7 @@ By [Mara Ellery](/about/) · Last reviewed 21 December 2026
 
 $19 once 20 cards + guide 30-day refund
 
-[Get the ADHD Home Reset](/go/reset.html)
+[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
 
 30-day refund if the cards do not help: reply to your receipt.
 
@@ -36,7 +36,7 @@ The idea is a card you read at the sink, a card on the mirror, a card on the pil
 
 ## All 20 cards
 
-Every card in the ADHD Home Reset, with the room it lives in and the job it covers. The five free cards use the same layout. Full printable steps ship in the PDF after purchase.
+Every card in the ADHD Home Reset, with the room it lives in and the job it covers. Three cards from the deck are shown in full below. The other cards use the same layout: the real time, three or four steps, and a bad-day line.
 
 Kitchen
 
@@ -198,6 +198,54 @@ the moment you cannot start
 
 A start card for the moment you cannot start, paired with Timer Sprint on days nobody is free.
 
+## Inside the kit
+
+These three paid cards are printed here in full, with the steps and the bad-day line, so you can see the layout before you buy.
+
+Laundry
+
+### Micro-Load
+
+5 to 10 min, no sorting
+
+- Basket in. If it looks like too much, it's the right amount.
+
+- Don't sort before something you were already going to do.
+
+- Wash it. Don't wait for the moment you next pass the machine.
+
+- Put away in one go. Don't leave the basket on the dryer overnight.
+
+**Bad day:** Start the machine with whatever's in the basket.
+
+Mornings
+
+### The Launchpad
+
+the minute before you leave
+
+- One spot by the door: bowl or tray. A fixed address for keys, wallet, badge.
+
+- Tonight: keys, wallet, bag, meds, headphones go on the launchpad.
+
+- Leaving means grabbing everything from ONE place. Out-of-sight pockets are where keys go missing.
+
+**Bad day:** Keys only. Future-you says thanks.
+
+Evenings
+
+### The 1st-Gear Trick
+
+the first minute of the evening reset
+
+- On the couch? Do not get up yet. Picture getting up and cleaning one thing, on a loop.
+
+- At some point your body goes. Momentum does the rest.
+
+- One thing is 1st gear. Shifting to 2nd takes less effort than stopping.
+
+**Bad day:** Stay in 1st gear: one thing, then couch with honor.
+
 ## Who it is for
 
 Late-diagnosed and self-identified ADHD adults who are tired of being told to try harder. People whose kitchen swings between spotless and disaster with nothing in between. People who can plan a deep clean but cannot start a five-minute one. If [wanting to clean and being able to start](/articles/cleaning-paralysis.html) feel like two different circuits in your head, this was written for you.
@@ -232,7 +280,7 @@ Every card carries a bad-day line. On hard days that line is the entire job, and
 | Bad-day version on every card | Yes | Yes |
 | Price | $0, direct PDF | $19 once, instant PDF, no subscription |
 
-If you have not tried the format yet, start with the [free five](/free-adhd-task-cards/) or one of the [free tools](/free-adhd-tools/). They use the same card format. If those help and you want the everyday rooms covered, the $19 deck is the next step.
+30-day refund if the cards do not help: reply to your receipt.
 
 ## How to use it
 
@@ -250,9 +298,13 @@ If you have not tried the format yet, start with the [free five](/free-adhd-task
 
 Digital. You get print-ready PDFs on Gumroad the moment you pay. Print at home or at a print shop, as many times as you want, on plain paper or cardstock.
 
+### Will I actually use these?
+
+Start with one card in one room. The card stays where the task happens, so you read one line and do one line instead of remembering a list. Unused cards are a menu, not a backlog.
+
 ### What if the cards do not fit how my brain works?
 
-If you buy the deck and the cards don't help, there is a 30-day refund: reply to your receipt. If you would rather check the format first, the free five use the same layout, so you know before you spend anything.
+If you buy the deck and the cards do not help, there is a 30-day refund: reply to your receipt. The 30-day refund is there so you can try the cards in your own home before deciding.
 
 ### Do I need an ADHD diagnosis to use it?
 
@@ -266,7 +318,7 @@ No. You pay $19 once and the PDFs are yours. Print them as many times as you lik
 
 $19 once. 20 cards + guide. Instant PDF.
 
-[Get the ADHD Home Reset](/go/reset-end.html)
+[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&utm_source=site&utm_medium=product_page_end&utm_campaign=home_reset)
 
 30-day refund if the cards do not help: reply to your receipt.
 

@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, ex
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { emailForm, renderArticle, renderPage, renderGuides, renderHome, renderNotFound, renderRobots, renderSitemap, renderLegacySitemap, renderFeed, renderLlms, renderLlmsFull, organizationLd, GROUP_LABELS } from "./templates/render.mjs";
+import { emailForm, renderArticle, renderPage, renderGuides, renderHome, renderNotFound, renderRobots, renderSitemap, renderLegacySitemap, renderFeed, renderLlms, renderLlmsFull, organizationLd, GROUP_LABELS, utmScript } from "./templates/render.mjs";
 import { htmlToMarkdown, markdown404, markdownPathFor } from "./templates/markdown.mjs";
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -155,7 +155,7 @@ const types = `<section class="types" id="types" style="max-width:var(--maxw);ma
 </section>
 `;
 if (!quiz.includes('id="types"')) quiz = quiz.replace("</main>", `</main>\n${types}`);
-quiz = quiz.replace("</body>", `<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-event]");if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}});</script>\n</body>`);
+quiz = quiz.replace("</body>", `${utmScript}\n</body>`);
 if (!quiz.includes('"#organization"') && !quiz.includes("/#organization")) quiz = quiz.replace("</head>", `<script type="application/ld+json">\n${JSON.stringify(organizationLd(cfg))}\n</script>\n</head>`);
 quiz = quiz.replace(/—/g, ",");
 write("quiz.html", quiz);
