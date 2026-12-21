@@ -5,7 +5,7 @@ Source for **https://neurotidy.co**. Neurotidy makes free printable ADHD task ca
 Site: https://neurotidy.co · Free task cards: https://neurotidy.co/free-adhd-task-cards/ · Free cleaning checklist: https://neurotidy.co/free-adhd-cleaning-checklist/ · Guides: https://neurotidy.co/guides/
 
 - `src/content/articles/*.json|*.body.html` — guides (metadata + body)
-- `src/content/pages/*` — free cards, $9 deck, about, mess types
+- `src/content/pages/*` — free cards, $19 deck, about, contact, mess types
 - `src/content/sources.json` — verified references (DOI-checked); every article cites only these
 - `src/build.mjs` → `dist/` (pages, sitemap, llms.txt, llms-full.txt, robots, vercel.json, assets)
 - `src/checks/audit.mjs` — deterministic SEO/answer-engine audit (`--dist` or `--origin URL`)

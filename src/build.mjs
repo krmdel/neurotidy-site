@@ -4,7 +4,8 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, ex
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { emailForm, renderArticle, renderPage, renderGuides, renderHome, renderRobots, renderSitemap, renderLegacySitemap, renderFeed, renderLlms, renderLlmsFull, GROUP_LABELS } from "./templates/render.mjs";
+import { emailForm, renderArticle, renderPage, renderGuides, renderHome, renderNotFound, renderRobots, renderSitemap, renderLegacySitemap, renderFeed, renderLlms, renderLlmsFull, organizationLd, GROUP_LABELS } from "./templates/render.mjs";
+import { htmlToMarkdown, markdown404, markdownPathFor } from "./templates/markdown.mjs";
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(SITE, "src");
@@ -20,6 +21,9 @@ const NOW = process.env.BUILD_DATE ? `${process.env.BUILD_DATE}T00:00:00Z` : new
 const stampOf = (prev, modified) => prev?.modified_at || `${modified}T00:00:00Z`;
 const cfg = JSON.parse(readFileSync(path.join(SRC, "site.config.json"), "utf8"));
 const sources = JSON.parse(readFileSync(path.join(SRC, "content/sources.json"), "utf8"));
+const deckCards = JSON.parse(readFileSync(path.join(SRC, "content/deck-cards.json"), "utf8"));
+if (!Array.isArray(deckCards) || deckCards.length !== 20) fail(`deck-cards.json must list exactly 20 cards, got ${deckCards?.length}`);
+const CHROME = "2026-12-21-seo-cro-agentic";
 const datesPath = path.join(SRC, "content/dates.json");
 const dates = existsSync(datesPath) ? JSON.parse(readFileSync(datesPath, "utf8")) : {};
 const hash = (s) => createHash("sha256").update(s).digest("hex").slice(0, 16);
@@ -62,7 +66,7 @@ const loadDir = (dir, kind) => readdirSync(dir).filter((f) => f.endsWith(".json"
   // Hash the rendered variant, so switching email capture on moves dateModified only where the copy changed.
   const { meta, body } = applyEmailCapture(rawMeta, rawBody);
   const key = `${kind}:${meta.slug || meta.name}`;
-  const h = hash(JSON.stringify({ ...meta, modified: undefined }) + body);
+  const h = hash(JSON.stringify({ ...meta, modified: undefined }) + body + CHROME);
   const prev = dates[key];
   const same = prev && prev.hash === h;
   const modified = same ? prev.modified : TODAY;
@@ -103,7 +107,7 @@ for (const p of pages) {
 }
 for (const p of pages.concat(articles)) for (const m of p.body.matchAll(/href="(\/[a-z0-9-]+\/(?:[a-z0-9-]+\/)?)"/g)) {
   const target = m[1];
-  if (!pagePaths.has(target) && !["/guides/", "/free-adhd-task-cards/", "/about/"].includes(target)) fail(`${p.slug || p.name} links to unknown page ${target}`);
+  if (!pagePaths.has(target) && !["/guides/", "/free-adhd-task-cards/", "/about/", "/contact/"].includes(target)) fail(`${p.slug || p.name} links to unknown page ${target}`);
 }
 
 // ---- render
@@ -117,7 +121,7 @@ for (const a of articles) {
 }
 const parentOf = (p) => (p.path.startsWith("/adhd-mess-types/") && p.path !== "/adhd-mess-types/" ? { name: "ADHD mess types", path: "/adhd-mess-types/" } : null);
 for (const p of pages) {
-  write(`${p.path.slice(1)}index.html`, renderPage(cfg, { ...p, parent: parentOf(p) }, { modified: p.modified }));
+  write(`${p.path.slice(1)}index.html`, renderPage(cfg, { ...p, parent: parentOf(p) }, { modified: p.modified, cards: deckCards }));
   // Page-owned files (e.g. a data download or /go/ stubs) ship only when the page itself ships.
   // Keys are output paths: "/go/x.html" is site-absolute, "x.json" sits next to the page.
   for (const [out, src] of Object.entries(p.files || {})) {
@@ -129,7 +133,7 @@ for (const p of pages) {
 }
 const guidesMod = articles.map((a) => a.modified).sort().at(-1);
 const guidesModAt = articles.map((a) => a.modified_at).sort().at(-1);
-write("guides/index.html", renderGuides(cfg, articles, { modified: guidesMod }));
+write("guides/index.html", renderGuides(cfg, articles, { modified: guidesMod, cards: deckCards }));
 entries.push({ path: "/guides/", modified: guidesMod, modified_at: guidesModAt });
 write("index.html", renderHome(cfg, articles, pages, { modified: guidesMod }));
 entries.unshift({ path: "/", modified: guidesMod, modified_at: guidesModAt });
@@ -152,8 +156,11 @@ const types = `<section class="types" id="types" style="max-width:var(--maxw);ma
 `;
 if (!quiz.includes('id="types"')) quiz = quiz.replace("</main>", `</main>\n${types}`);
 quiz = quiz.replace("</body>", `<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-event]");if(a&&window.va){va("event",{name:a.getAttribute("data-event"),data:{path:location.pathname}})}});</script>\n</body>`);
+if (!quiz.includes('"#organization"') && !quiz.includes("/#organization")) quiz = quiz.replace("</head>", `<script type="application/ld+json">\n${JSON.stringify(organizationLd(cfg))}\n</script>\n</head>`);
 quiz = quiz.replace(/—/g, ",");
 write("quiz.html", quiz);
+write("404.html", renderNotFound(cfg));
+write("404.md", markdown404({ url: "/unknown" }));
 {
   const same = dates["quiz"]?.hash === hash(quiz);
   const modified = same ? dates["quiz"].modified : TODAY;
@@ -174,12 +181,24 @@ write("vercel.json", JSON.stringify({
   headers: [
     { source: "/(.*)", headers: [
       { key: "X-Content-Type-Options", value: "nosniff" }, { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-      { key: "X-Frame-Options", value: "SAMEORIGIN" }, { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" } ] },
+      { key: "X-Frame-Options", value: "SAMEORIGIN" }, { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+      { key: "Vary", value: "Accept" } ] },
     { source: "/style.css", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
     { source: "/(.*).pdf", headers: [{ key: "Cache-Control", value: "public, max-age=604800" }] },
+    { source: "/(.*).md", headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }, { key: "Vary", value: "Accept" }] },
   ],
 }, null, 2) + "\n");
 for (const f of ["style.css", "BingSiteAuth.xml", "d762449bf13f0503c58f46b2c9758ee4.txt"]) cpSync(path.join(SITE, f), path.join(DIST, f));
+const htmlFiles = [];
+const walkHtml = (dir) => { for (const f of readdirSync(dir)) { const p = path.join(dir, f); if (statSync(p).isDirectory()) walkHtml(p); else if (f.endsWith(".html") && !p.includes(`${path.sep}go${path.sep}`) && !p.includes(`${path.sep}tools${path.sep}`)) htmlFiles.push(p); } };
+walkHtml(DIST);
+for (const f of htmlFiles) {
+  const rel = "/" + path.relative(DIST, f).split(path.sep).join("/");
+  const urlPath = rel.endsWith("/index.html") ? rel.slice(0, -"index.html".length) : rel;
+  const mdRel = markdownPathFor(urlPath).slice(1);
+  const pageUrl = cfg.origin + (urlPath === "/404.html" ? "/404.html" : urlPath);
+  write(mdRel, htmlToMarkdown(readFileSync(f, "utf8"), { url: pageUrl, title: (readFileSync(f, "utf8").match(/<title>([^<]*)<\/title>/) || [])[1] }));
+}
 cpSync(path.join(SITE, "go"), path.join(DIST, "go"), { recursive: true });
 cpSync(path.join(SRC, "assets"), DIST, { recursive: true });
 // A preview must not move real modified dates (a draft would otherwise be stamped with the preview day).

@@ -16,14 +16,17 @@ img{max-width:100%;height:auto}
 
 /* header / footer */
 header.site{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
   max-width:var(--maxw);margin:0 auto;padding:18px 20px;
 }
 .brand{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
-.nav-cta{
-  font-size:14px;font-weight:600;text-decoration:none;color:var(--accent);
-  background:var(--soft);padding:8px 14px;border-radius:999px;white-space:nowrap;
+.nav-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.nav-cta,.nav-deck{
+  font-size:14px;font-weight:600;text-decoration:none;
+  padding:8px 14px;border-radius:999px;white-space:nowrap;
 }
+.nav-cta{color:var(--accent);background:var(--soft)}
+.nav-deck{color:var(--accent-ink);background:var(--accent)}
 footer.site{
   max-width:var(--maxw);margin:40px auto 0;padding:24px 20px 48px;
   border-top:1px solid var(--line);color:var(--muted);font-size:14px;
@@ -127,7 +130,31 @@ a.cite:hover{color:var(--accent)}
 .product-shots{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .product-shots figure{flex:1 1 260px;max-width:340px;margin:0}
 .refund-line{font-size:15px;color:var(--muted);margin-top:4px}
+.refund-badge{
+  display:inline-block;margin:10px 0 0;padding:8px 12px;border-radius:999px;
+  background:#eef8f1;color:#1d6b3a;font-size:14px;font-weight:700;
+}
 .buybox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:26px 0}
+.hero-product{display:grid;gap:16px;margin:0 0 24px}
+@media(min-width:700px){
+  .hero-product{grid-template-columns:1.1fr .9fr;align-items:center}
+  .hero-shot{order:-1}
+}
+.buy-top .button{white-space:normal;text-align:center}
+.hero-shot{margin:0}
+.hero-shot img{max-width:100%}
+.buy-top{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.offer-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.offer-facts span{background:var(--soft);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}
+.deck-gallery{margin:28px 0}
+.deck-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:620px){.deck-grid{grid-template-columns:1fr 1fr}}
+.deck-card{margin:0}
+main.article .deck-card h3,.deck-card h3{margin:0 0 6px;font-size:18px}
+.deck-cat{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 4px;font-weight:700}
+.upsell{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 20px;margin:28px 0 8px}
+main.article .upsell h2,.upsell h2{margin:0 0 6px;font-size:20px}
+.upsell-kicker{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 4px;font-weight:700}
 .buybox h2{margin-top:0}
 .signup{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0 22px}
 .signup .signup-title{font-size:18px;margin:0 0 4px}

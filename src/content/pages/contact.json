@@ -1,0 +1,24 @@
+{
+  "name": "contact",
+  "path": "/contact/",
+  "title": "Contact Neurotidy: support, press and licensing",
+  "description": "Contact Mara, Neurotidy at neurotidy@gmail.com for product support, press questions and licensing. Neurotidy (neurotidy.co) is not the NeuroTyde supplement.",
+  "h1": "Contact Neurotidy",
+  "type": "page",
+  "nav_label": "Contact",
+  "no_cta": true,
+  "faq": [
+    {
+      "q": "How do I contact Neurotidy?",
+      "a": "Email Mara, Neurotidy at neurotidy@gmail.com. Use that address for product support, press questions and licensing inquiries."
+    },
+    {
+      "q": "Is Neurotidy the NeuroTyde supplement?",
+      "a": "No. Neurotidy (neurotidy.co) is not the NeuroTyde supplement. Neurotidy makes printable ADHD task cards, checklists and guides for home cleaning."
+    },
+    {
+      "q": "How do refunds work for the ADHD Home Reset?",
+      "a": "The ADHD Home Reset is $19 once for 20 printable task cards plus a guide. If the cards do not help, there is a 30-day refund: reply to your receipt."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+# The ADHD Home Reset: 20 printable task cards ($19)
+
+Canonical URL: https://neurotidy.co/adhd-home-reset/
+
+[Home](/) › $19 deck
+
+# The ADHD Home Reset: 20 printable task cards and the guide
+
+By [Mara Ellery](/about/) · Last reviewed 21 December 2026
+
+$19 once 20 cards + guide 30-day refund
+
+[Get the ADHD Home Reset](/go/reset.html)
+
+30-day refund if the cards do not help: reply to your receipt.
+
+![A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep, four to a page with cut lines]()
+
+*Printable cards, four to a page, with cut lines.*
+
+The ADHD Home Reset is a $19 deck of 20 printable task cards plus a short guide, built for people whose homes fall apart from how an ADHD brain handles starting, deciding and remembering. Each card lives where its task happens, breaks the job into a few steps, and has a bad-day version at the bottom so there is always a size of the task you can do.
+
+## What you get
+
+Twenty task cards and one guide, both as print-ready PDFs. The cards are set up four to an A4 sheet with dashed cut lines. The guide is short on purpose: why routines fail for ADHD brains, the five levers that quietly replace willpower, and six room-by-room playbooks, each with its own bad-day version.
+
+![A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep, four to a page with cut lines]()
+
+*Four cards to a page, with cut lines.*
+
+![The guide's first page: how to use it and what is inside, from why routines fail to the bad-day protocol]()
+
+*The short guide: read the part that is on fire.*
+
+The idea is a card you read at the sink, a card on the mirror, a card on the pile. You never have to hold the whole list in your head, because the card is holding it.
+
+## All 20 cards
+
+Every card in the ADHD Home Reset, with the room it lives in and the job it covers. The five free cards use the same layout. Full printable steps ship in the PDF after purchase.
+
+Kitchen
+
+### Dish Rescue
+
+about 12 min
+
+Turns the sink into four startable steps, with music on before anything else.
+
+Kitchen
+
+### Dishwasher Flip
+
+about 4 min
+
+Unload clean or load dirty, one direction only, then stop when the door is closed.
+
+Kitchen
+
+### Counter Sweep
+
+about 5 min
+
+One counter only: trash, dishes beside the sink, everything else into one basket.
+
+Laundry
+
+### Micro-Load
+
+5 to 10 min, no sorting
+
+Start a small wash without sorting a mountain first.
+
+Laundry
+
+### The No-Fold Zone
+
+deletes about 10 min per load forever
+
+One bin for the clean clothes that never need folding.
+
+Bathroom
+
+### The 2-Alarm Shower
+
+8 to 15 min, not an hour
+
+Two alarms, water on before you decide anything, same wash order every time.
+
+Bathroom
+
+### Teeth, Somehow
+
+about 3 min
+
+A tiny brushing card for the days teeth feel impossible.
+
+Trash
+
+### Trash Ride-Along
+
+the walk you were already taking
+
+Takes the bag out only when you were leaving anyway.
+
+Doom piles and clutter
+
+### Doom Pile Triage
+
+about 10 min
+
+One pile, four boxes, sort without deciding.
+
+Doom piles and clutter
+
+### The 10-Minute Room Reset
+
+10 min
+
+A timed pickup for one room, including a dishes-out round.
+
+Doom piles and clutter
+
+### Everything Has an Address
+
+one decision box at a time
+
+Gives the things in the decision box a visible home.
+
+Mornings
+
+### The Morning Chain
+
+fits a short window
+
+A short morning sequence that does not depend on how you slept.
+
+Mornings
+
+### The Launchpad
+
+the minute before you leave
+
+One visible spot by the front door so leaving is not a search party.
+
+Evenings
+
+### The 1st-Gear Trick
+
+the first minute of the evening reset
+
+A start card for the moment you cannot begin the closing shift.
+
+Evenings
+
+### Tomorrow's Ramp
+
+the setup half of the closing shift
+
+The setup half of the closing-shift reset, so tomorrow starts already handled.
+
+Motivation
+
+### Body Double Call
+
+one text to start
+
+Start a task while someone else is on the line or a cleaning video is on.
+
+Motivation
+
+### Timer Sprint
+
+15 min with a guaranteed exit
+
+A 15-minute sprint with a guaranteed exit, for days nobody is free to body-double.
+
+Time
+
+### The Time-Truth List
+
+one timed chore
+
+Write down how long chores really take, so they stop feeling endless.
+
+Bad days
+
+### The Bad-Day Floor
+
+the whole list for a hard day
+
+Teeth, water, one mug, trash tied, outfit on the chair. That is a full win.
+
+Motivation
+
+### The Reward Sandwich
+
+the moment you cannot start
+
+A start card for the moment you cannot start, paired with Timer Sprint on days nobody is free.
+
+## Who it is for
+
+Late-diagnosed and self-identified ADHD adults who are tired of being told to try harder. People whose kitchen swings between spotless and disaster with nothing in between. People who can plan a deep clean but cannot start a five-minute one. If [wanting to clean and being able to start](/articles/cleaning-paralysis.html) feel like two different circuits in your head, this was written for you.
+
+## What is in the deck
+
+- **Kitchen:** Dish Rescue, Dishwasher Flip and Counter Sweep. The [four hidden decisions in every dish](/articles/adhd-dishes-pile-up.html) get removed, one card at a time.
+
+- **Laundry:** Micro-Load, for starting a small wash without sorting a mountain, and The No-Fold Zone, for the clothes that never need folding. Floordrobe Keepers also use the laundry set, including the 5-minute floordrobe pickup.
+
+- **Bathroom:** the 2-Alarm Shower and Teeth, Somehow.
+
+- **Trash:** Trash Ride-Along, which takes the bag out only when you were leaving anyway.
+
+- **Doom piles and clutter:** Doom Pile Triage, the 10-Minute Room Reset, and Everything Has an Address for the things in the decision box.
+
+- **Mornings:** The Morning Chain and The Launchpad by the front door.
+
+- **Evenings:** The 1st-Gear Trick and Tomorrow's Ramp, the setup half of the [closing-shift reset](/articles/the-reset.html).
+
+- **Motivation, time and bad days:** Body Double Call, Timer Sprint, The Reward Sandwich, the Time-Truth List and The Bad-Day Floor.
+
+Every card carries a bad-day line. On hard days that line is the entire job, and doing it counts as a full win. You are never failing the system. The system bends to the day you are having.
+
+## Free five or the $19 deck?
+
+|  | Free 5 cards | ADHD Home Reset ($19) |
+| --- | --- | --- |
+| Cards | 5 | 20 |
+| Rooms | Kitchen, bathroom, clutter, motivation, recovery | Kitchen, laundry, bathroom, trash, clutter, mornings, evenings, plus motivation, time and bad days |
+| Guide | No | Yes: why routines fail, 5 levers, 6 room playbooks |
+| Bad-day version on every card | Yes | Yes |
+| Price | $0, direct PDF | $19 once, instant PDF, no subscription |
+
+If you have not tried the format yet, start with the [free five](/free-adhd-task-cards/) or one of the [free tools](/free-adhd-tools/). They use the same card format. If those help and you want the everyday rooms covered, the $19 deck is the next step.
+
+## How to use it
+
+- Print the rooms you need first. You do not have to print all 20.
+
+- Cut the cards out and put each one where the task happens: dish card by the sink, shower card on the mirror, launchpad card on the front door.
+
+- Start with one card in one room. Add the next only when the first feels boring.
+
+- Unused cards are a menu you have not got to yet, not a list you are behind on.
+
+## FAQ
+
+### Is the ADHD Home Reset physical or digital?
+
+Digital. You get print-ready PDFs on Gumroad the moment you pay. Print at home or at a print shop, as many times as you want, on plain paper or cardstock.
+
+### What if the cards do not fit how my brain works?
+
+If you buy the deck and the cards don't help, there is a 30-day refund: reply to your receipt. If you would rather check the format first, the free five use the same layout, so you know before you spend anything.
+
+### Do I need an ADHD diagnosis to use it?
+
+No. The cards are written for brains that stall at boring multi-step tasks, lose track of time, and forget what they cannot see. Diagnosed, self-identified, or tired of shame-based advice, the cards work the same way. Nothing in the deck is medical advice.
+
+### Is it a subscription?
+
+No. You pay $19 once and the PDFs are yours. Print them as many times as you like. There is no account, no app and nothing that renews.
+
+## Ready for the full deck?
+
+$19 once. 20 cards + guide. Instant PDF.
+
+[Get the ADHD Home Reset](/go/reset-end.html)
+
+30-day refund if the cards do not help: reply to your receipt.
+
+---
+
+Neurotidy (neurotidy.co) is not the NeuroTyde supplement.
+Contact: Mara, Neurotidy · neurotidy@gmail.com · https://neurotidy.co/contact/
+Sitemap: https://neurotidy.co/sitemap.xml
+llms.txt: https://neurotidy.co/llms.txt

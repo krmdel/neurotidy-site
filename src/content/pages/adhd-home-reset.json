@@ -17,7 +17,7 @@
     },
     {
       "q": "Do I need an ADHD diagnosis to use it?",
-      "a": "No. The cards are written for brains that stall at boring multi-step tasks, lose track of time, and forget what they cannot see. Diagnosed, self-identified or just tired of shame-based advice, the cards work the same way. Nothing in the deck is medical advice."
+      "a": "No. The cards are written for brains that stall at boring multi-step tasks, lose track of time, and forget what they cannot see. Diagnosed, self-identified, or tired of shame-based advice, the cards work the same way. Nothing in the deck is medical advice."
     },
     {
       "q": "Is it a subscription?",
@@ -33,18 +33,34 @@
         "@type": "Brand",
         "name": "Neurotidy"
       },
+      "image": [
+        "/images/og-deck.jpg",
+        "/images/deck-cards-sheet.webp",
+        "/adhd-home-reset/cover.png"
+      ],
+      "url": "/adhd-home-reset/",
+      "sku": "adhd-home-reset",
       "offers": {
         "@type": "Offer",
-        "price": "19",
+        "price": "19.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "url": "https://neurotidy.gumroad.com/l/adhd-home-reset"
-      },
-      "image": "/images/og-deck.jpg"
+        "url": "https://neurotidy.gumroad.com/l/adhd-home-reset",
+        "itemCondition": "https://schema.org/NewCondition",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "US",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 30,
+          "refundType": "https://schema.org/FullRefund",
+          "returnFees": "https://schema.org/FreeReturn",
+          "description": "30-day refund if the cards do not help: reply to your receipt."
+        }
+      }
     }
   ],
   "og_image": "/images/og-deck.jpg",
   "no_cta": true,
   "nav_cta": false,
-  "end_box": "<aside class=\"buybox\"><h2>Ready for the full deck?</h2>\n<p>20 cards and the guide, $19 once, instant PDF.</p>\n<p><a class=\"button\" href=\"/go/reset-end.html\" data-event=\"click_gumroad_19_end\">Get the ADHD Home Reset</a></p>\n<p class=\"refund-line\">30-day refund if the cards don't help: reply to your receipt.</p></aside>"
+  "end_box": "<aside class=\"buybox\"><h2>Ready for the full deck?</h2>\n<p>$19 once. 20 cards + guide. Instant PDF.</p>\n<p><a class=\"button\" href=\"/go/reset-end.html\" data-event=\"click_gumroad_19_end\">Get the ADHD Home Reset</a></p>\n<p class=\"refund-badge\">30-day refund if the cards do not help: reply to your receipt.</p></aside>"
 }
