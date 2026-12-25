@@ -134,7 +134,7 @@ function decorate(href,placement){
     if(!same&&!gum) return href;
     KEYS.forEach(function(k){if(src[k]) u.searchParams.set(k,src[k])});
     if(paidGumroad(u)){
-      u.searchParams.set("wanted","true");
+      u.searchParams.delete("wanted");
       if(!src.utm_content&&placement) u.searchParams.set("utm_content",placement);
       if(!u.searchParams.get("utm_campaign")) u.searchParams.set("utm_campaign","home_reset");
     }
