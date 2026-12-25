@@ -112,7 +112,7 @@
 <p>It is for anyone whose week falls apart at "what should I clean today". That includes ADHD adults, people waiting on a diagnosis, and anyone with a brain that stalls on choosing. It is not a deep-cleaning schedule and it will not get a house spotless; it keeps a home from sliding and makes the sliding stop feeling like a character flaw. If your home is past the point where a 10-minute reset makes a visible difference, start with the <a href="/articles/low-energy-adhd-cleaning-list.html">low-energy list</a> for a week first, then come back to the planner.</p>
 <p>Nothing on this page is medical advice. The guides it links to list their sources, and the planner itself makes no claims that need one: it is a piece of paper that decides so you do not have to.</p>
 </section>
-<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}if(!w)return;e.preventDefault();location.href=d.href});</script>
+<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}e.preventDefault();if(!w||w.closed){var a=document.createElement("a");a.href=pdf;a.setAttribute("download","");a.rel="noopener";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){location.href=d.href},400);return}location.href=d.href});</script>
 <section class="faq"><h2>FAQ</h2>
 <h3>Is the ADHD cleaning planner really free?</h3><p>Yes. The PDF is a direct file. No email, no checkout, no trial. The download button opens that file, then a short next step you can skip. It is one A4 page, prints on any home printer, and you can print a fresh one every Monday.</p>
 <h3>What is the difference between the planner and the checklist?</h3><p>The checklist is room by room: pick a room, run its reset. The planner is day by day: each weekday has one theme, one named first step and a bad-day line, so you never decide what to clean, only whether today is a low, mid or high energy day. Most people keep the checklist on the fridge and the planner on the wall by it.</p>
@@ -122,9 +122,10 @@
 <aside class="upsell" id="deck-upsell">
 <p class="upsell-kicker">Paid deck</p>
 <h2>ADHD Home Reset</h2>
-<p>$19 once. 20 printable task cards + guide. 30-day refund.</p>
-<p><a class="button" href="/adhd-home-reset/">See the 20-card deck</a></p>
+<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
+<p><a class="button" href="/adhd-home-reset/">See the ADHD Home Reset</a></p>
 </aside>
+
 <aside class="cta" id="free"><h2>Get the free printable ADHD task cards</h2>
 <p>Five ready-to-print cards that turn "clean the kitchen" into steps your brain can actually start. Free, no email, the PDF is a direct file.</p>
 <a class="button" href="/free-adhd-task-cards/">Get the free cards</a>
@@ -138,7 +139,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){

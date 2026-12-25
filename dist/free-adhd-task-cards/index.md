@@ -6,15 +6,23 @@ Canonical URL: https://neurotidy.co/free-adhd-task-cards/
 
 # 5 free printable ADHD task cards, no email needed
 
-By [Mara Ellery](/about/) · Last reviewed 21 December 2026
+By [Mara Ellery](/about/) · Last reviewed 25 December 2026
 
 These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.
+
+**Free:** the 5 cards on this page, as a direct PDF. No email needed.
+
+[Download the free cards (PDF)](/go/cards.html)
+
+**Want every room covered?** The ADHD Home Reset: 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
+
+[See the ADHD Home Reset](/go/free-deck.html)
 
 ## What these cards are
 
 A task card is a small printed card that lives where the task happens. Dish card by the sink. Shower card on the bathroom mirror. Instead of holding "clean the kitchen" in your head as one giant blob, you read one line and do one line.
 
-The five cards below are the free sample of the [ADHD Home Reset](/adhd-home-reset/), a 20-card deck built from real ADHD discussions about cleaning and home life. The full text of every free card is on this page, so you can read them before you print anything.
+The five cards below are the free sample of the [ADHD Home Reset](/adhd-home-reset/), 20 core cards + 3 bonus cards and a short guide, built from real ADHD discussions about cleaning and home life. The full text of every free card is on this page, so you can read them before you print anything.
 
 [Download the free cards (PDF, no email needed)](/go/cards.html)
 
@@ -116,15 +124,19 @@ Recovery. Hitting the floor on a bad day = 10/10.
 
 If you want to know why this works better than willpower, the [5-minute reset](/articles/the-reset.html) and [cleaning paralysis](/articles/cleaning-paralysis.html) guides explain the mechanism. If you are not sure which card to start with, the [60-second mess-type quiz](/quiz.html) picks one for you.
 
+**If these five fit how you work:** the ADHD Home Reset adds cards for laundry, trash, mornings and evenings, plus a short guide. It is 20 core cards + 3 bonus cards, $19 once, with a 30-day refund.
+
+[See the ADHD Home Reset](/go/free-deck.html)
+
 ## What's next if these help
 
-These five are a taste of the full deck. The [ADHD Home Reset](/adhd-home-reset/) has all 20 cards (kitchen, laundry, bathroom, trash, doom piles, mornings and evenings) plus a short guide on why routines fail and what to use instead. It costs $19, once, no subscription. Start with the free five though. If the free cards do not click, the deck will not either, and you will have lost nothing. If you would rather have everything on one sheet than on separate cards, the [free printable ADHD cleaning checklist](/free-adhd-cleaning-checklist/) is the same resets on one A4 page.
+These five are a taste of the full deck. The [ADHD Home Reset](/adhd-home-reset/) has 20 core cards + 3 bonus cards (kitchen, laundry, bathroom, trash, doom piles, mornings and evenings) plus a short guide on why routines fail and what to use instead. It costs $19, once, no subscription. Start with the free five though. If the free cards do not click, the deck will not either, and you will have lost nothing. If you would rather have everything on one sheet than on separate cards, the [free printable ADHD cleaning checklist](/free-adhd-cleaning-checklist/) is the same resets on one A4 page.
 
 ## FAQ
 
 ### Are the ADHD task cards really free?
 
-Yes. The PDF is a direct file. There is no checkout, no trial and no catch. The download button opens that file, then a short next step you can skip. The five cards are a sample of the 20-card ADHD Home Reset, which costs $19 if you want the rest later.
+Yes. The PDF is a direct file. There is no checkout, no trial and no catch. The download button opens that file, then a short next step you can skip. The five cards are a sample of the ADHD Home Reset, 20 core cards + 3 bonus cards, which costs $19 if you want the rest later.
 
 ### Do I need to give my email to download the cards?
 
@@ -142,9 +154,9 @@ Paid deck
 
 ## ADHD Home Reset
 
-$19 once. 20 printable task cards + guide. 30-day refund.
+$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the 20-card deck](/adhd-home-reset/)
+[See the ADHD Home Reset](/adhd-home-reset/)
 
 ---
 

@@ -76,6 +76,7 @@
 <h3>Should I just stop doing deep cleans?</h3><p>No. Keep them if you enjoy them. The change is what happens between them. A tiny daily floor keeps the house from ever reaching unbearable, so the next deep clean is a choice instead of an emergency.</p></section>
 
 
+
 <aside class="cta" id="free"><h2>Get the free printable ADHD task cards</h2>
 <p>Five ready-to-print cards that turn "clean the kitchen" into steps your brain can actually start. Free, no email, the PDF is a direct file.</p>
 <a class="button" href="/free-adhd-task-cards/">Get the free cards</a>
@@ -89,7 +90,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){

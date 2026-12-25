@@ -122,8 +122,31 @@ a.cite:hover{color:var(--accent)}
 .startbox p{margin:6px 0}
 .startbox .button{margin-right:6px}
 .startbox-or{font-size:15px}
+.bridge{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:14px 0 22px}
+.bridge p{margin:6px 0}
+.bridge-paths{display:grid;gap:12px}
+@media(min-width:360px){.bridge-paths{grid-template-columns:1fr 1fr}}
+.bridge-path{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+.bridge .button,.bridge-path .button{margin-top:6px}
+.bridge-path .button{white-space:normal;text-align:center}
+@media(max-width:619px){
+  header.site{padding:10px 16px 8px}
+  .nav-cta,.nav-deck{padding:6px 10px;font-size:13px}
+  main.article{padding:4px 16px 0}
+  main.article h1{font-size:26px;margin:10px 0 6px}
+  .crumbs{margin:8px 0 0}
+  .byline{margin:0 0 8px}
+  .lede{font-size:16px;line-height:1.45;padding:10px 12px;margin:0 0 12px}
+  .bridge{padding:10px 12px;margin:8px 0 14px}
+  .bridge p,.bridge-path p{margin:4px 0;font-size:15px;line-height:1.4}
+  .bridge-paths{gap:8px}
+  .bridge-path{padding:8px}
+  .button{padding:10px 12px;font-size:15px}
+  .hero{padding:10px 16px 4px}
+  .hero h1{font-size:28px;margin:6px 0}
+  .hero p.sub{font-size:16px;margin:0 auto 8px}
+}
 .deck-line{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:16px}
-.cta-img{display:block;width:100%;max-width:300px;height:auto;margin:14px auto 0;border-radius:10px;border:1px solid var(--line)}
 .product-shot{margin:16px 0 22px;text-align:center}
 .product-shot img{width:100%;max-width:440px;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.08)}
 .product-shot figcaption{font-size:14px;color:var(--muted);margin-top:6px}

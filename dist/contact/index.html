@@ -78,6 +78,7 @@
 
 
 
+
 </main>
 <footer class="site"><p>Neurotidy. 5-minute reset systems for ADHD homes. Built from real ADHD discussions, not willpower. <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/guides/">All guides</a> · <a href="/free-adhd-task-cards/">Free cards</a> · <a href="/free-adhd-tools/">Free tools</a> · <a href="/adhd-home-reset/">The $19 deck</a> · <a href="https://www.instagram.com/neuro.tidy/">Instagram</a> · <a href="https://www.tiktok.com/@neuro.tidy">TikTok</a> · <a href="/privacy/">Privacy</a></p>
 <p class="small">Mara, Neurotidy · <a href="mailto:neurotidy@gmail.com">neurotidy@gmail.com</a> · Neurotidy (neurotidy.co) is not the NeuroTyde supplement.</p></footer>
@@ -87,7 +88,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){

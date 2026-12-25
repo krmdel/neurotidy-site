@@ -65,9 +65,10 @@
 <aside class="upsell" id="deck-upsell">
 <p class="upsell-kicker">Paid deck</p>
 <h2>ADHD Home Reset</h2>
-<p>$19 once. 20 printable task cards + guide. 30-day refund.</p>
-<p><a class="button" href="/adhd-home-reset/">See the 20-card deck</a></p>
+<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
+<p><a class="button" href="/adhd-home-reset/">See the ADHD Home Reset</a></p>
 </aside>
+
 
 </main>
 <footer class="site"><p>Neurotidy. 5-minute reset systems for ADHD homes. Built from real ADHD discussions, not willpower. <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/guides/">All guides</a> · <a href="/free-adhd-task-cards/">Free cards</a> · <a href="/free-adhd-tools/">Free tools</a> · <a href="/adhd-home-reset/">The $19 deck</a> · <a href="https://www.instagram.com/neuro.tidy/">Instagram</a> · <a href="https://www.tiktok.com/@neuro.tidy">TikTok</a> · <a href="/privacy/">Privacy</a></p>
@@ -78,7 +79,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){
