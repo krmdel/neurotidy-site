@@ -6,13 +6,27 @@ Canonical URL: https://neurotidy.co/
 
 Not willpower. Not shame. 5-minute resets and plain guides built from real ADHD discussions, with the research listed on every page.
 
+**Free:** 5 printable ADHD task cards. Direct PDF, no email needed.
+
+[Get the 5 free cards](/free-adhd-task-cards/)
+
+**$19 once:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.
+
+[See the ADHD Home Reset](/go/home-deck.html)
+
 ## Get the free printable ADHD task cards
 
 Five ready-to-print cards that turn "clean the kitchen" into steps your brain can actually start. Free, no email, direct PDF.
 
 [Get the free cards](/free-adhd-task-cards/)
 
-![A printed sheet of the free Neurotidy task cards: Dish Rescue, the 2-Alarm Shower and Doom Pile Triage, each with steps and a bad-day line]()
+Paid deck
+
+## The ADHD Home Reset
+
+$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.
+
+[See the ADHD Home Reset](/go/home-deck.html)
 
 ## What's your ADHD mess type?
 
@@ -21,16 +35,6 @@ Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60
 [Take the free quiz](/quiz.html) [Read about the four types](/adhd-mess-types/)
 
 Read your type straight away: [Doom Piler](/adhd-mess-types/doom-piler/), [Floordrobe Keeper](/adhd-mess-types/floordrobe-keeper/), [Out of Sight, Out of Mind](/adhd-mess-types/out-of-sight-out-of-mind/), [Churn and Burn](/adhd-mess-types/churn-and-burn/).
-
-Paid deck
-
-## The ADHD Home Reset
-
-$19 once. 20 printable task cards + guide. 30-day refund. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.
-
-[See the 20-card deck](/adhd-home-reset/)
-
-![A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep]()
 
 Start here
 

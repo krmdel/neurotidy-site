@@ -95,7 +95,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){
@@ -192,8 +192,8 @@ ${emailSlot("guide-end")}</aside>`;
 export const paidUpsell = (cfg) => `<aside class="upsell" id="deck-upsell">
 <p class="upsell-kicker">Paid deck</p>
 <h2>ADHD Home Reset</h2>
-<p>$19 once. 20 printable task cards + guide. 30-day refund.</p>
-<p><a class="button" href="${cfg.products.home_reset_page}">See the 20-card deck</a></p>
+<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
+<p><a class="button" href="${cfg.products.home_reset_page}">See the ADHD Home Reset</a></p>
 </aside>`;
 
 const UPSELL_PATHS = new Set([
@@ -305,10 +305,11 @@ ${header(cfg, { navCta: p.nav_cta !== false })}
 ${breadcrumbHtml(crumbs)}
 <h1>${p.h1}</h1>
 ${p.byline === false ? "" : `<p class="byline">By <a href="${cfg.author.path}">${esc(cfg.author.name)}</a> · Last reviewed ${fmtDate(modified)}</p>`}
-${body}${/data-pdf=/.test(p.body) ? `\n<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}if(!w)return;e.preventDefault();location.href=d.href});</script>` : ""}
+${body}${/data-pdf=/.test(p.body) ? `\n<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}e.preventDefault();if(!w||w.closed){var a=document.createElement("a");a.href=pdf;a.setAttribute("download","");a.rel="noopener";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){location.href=d.href},400);return}location.href=d.href});</script>` : ""}
 ${p.faq && p.faq.length && !/class="faq"/.test(p.body) ? `<section class="faq"><h2>FAQ</h2>\n${p.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join("\n")}</section>` : ""}
 ${p.end_box ? p.end_box.trim() : ""}
 ${showUpsell ? paidUpsell(cfg) : ""}
+${p.path === "/best-free-adhd-cleaning-tools/" ? `<p class="small">Or start free: <a href="/go/cmp-cards.html" data-event="click_bridge_cards_cmp">5 printable ADHD task cards, no email needed</a>.</p>` : ""}
 ${showFreeCta ? ctaFree(cfg) : ""}
 </main>
 ${footer(cfg)}`;
@@ -360,26 +361,32 @@ ${header(cfg)}
 <section class="hero">
 <h1>Cleaning systems for how your ADHD brain actually works</h1>
 <p class="sub">Not willpower. Not shame. 5-minute resets and plain guides built from real ADHD discussions, with the research listed on every page.</p>
+<div class="bridge-paths" id="hero-paths" style="max-width:720px;margin:18px auto 0;text-align:left;">
+<div class="bridge-path"><p><strong>Free:</strong> 5 printable ADHD task cards. Direct PDF, no email needed.</p>
+<p><a class="button" href="/free-adhd-task-cards/" data-event="click_bridge_cards_home">Get the 5 free cards</a></p></div>
+<div class="bridge-path"><p><strong>$19 once:</strong> The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.</p>
+<p><a class="button secondary" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a></p></div>
+</div>
 </section>
 
 <aside class="cta" id="free" style="max-width:720px;margin:8px auto 0;">
 <h2>Get the free printable ADHD task cards</h2>
 <p>Five ready-to-print cards that turn "clean the kitchen" into steps your brain can actually start. Free, no email, direct PDF.</p>
-<a class="button" href="${cfg.products.free_cards_page}">Get the free cards</a>
-<img class="cta-img" src="/images/free-cards-sheet.webp" width="900" height="1178" alt="A printed sheet of the free Neurotidy task cards: Dish Rescue, the 2-Alarm Shower and Doom Pile Triage, each with steps and a bad-day line"></aside>
+<a class="button" href="${cfg.products.free_cards_page}" data-event="click_bridge_cards_home">Get the free cards</a>
+</aside>
+
+<aside class="cta upsell" id="deck" style="max-width:720px;margin:8px auto 0;">
+<p class="upsell-kicker">Paid deck</p>
+<h2>The ADHD Home Reset</h2>
+<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.</p>
+<a class="button" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a>
+</aside>
 
 <aside class="cta" id="quiz" style="max-width:720px;margin:8px auto 0;">
 <h2>What's your ADHD mess type?</h2>
 <p>Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60-second quiz and get the one reset card your brain needs first. All four are valid, and none of them is a character verdict.</p>
 <a class="button" href="/quiz.html">Take the free quiz</a> <a class="button secondary" href="/adhd-mess-types/">Read about the four types</a>
 <p style="margin:10px 0 0;font-size:.95rem">Read your type straight away: <a href="/adhd-mess-types/doom-piler/">Doom Piler</a>, <a href="/adhd-mess-types/floordrobe-keeper/">Floordrobe Keeper</a>, <a href="/adhd-mess-types/out-of-sight-out-of-mind/">Out of Sight, Out of Mind</a>, <a href="/adhd-mess-types/churn-and-burn/">Churn and Burn</a>.</p></aside>
-
-<aside class="cta upsell" id="deck" style="max-width:720px;margin:8px auto 0;">
-<p class="upsell-kicker">Paid deck</p>
-<h2>The ADHD Home Reset</h2>
-<p>$19 once. 20 printable task cards + guide. 30-day refund. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.</p>
-<a class="button" href="${cfg.products.home_reset_page}">See the 20-card deck</a>
-<img class="cta-img" src="/images/deck-cards-sheet.webp" width="900" height="1178" alt="A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep"></aside>
 
 <p class="section-label">Start here</p>
 <div class="grid">

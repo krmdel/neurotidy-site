@@ -83,9 +83,10 @@
 <aside class="upsell" id="deck-upsell">
 <p class="upsell-kicker">Paid deck</p>
 <h2>ADHD Home Reset</h2>
-<p>$19 once. 20 printable task cards + guide. 30-day refund.</p>
-<p><a class="button" href="/adhd-home-reset/">See the 20-card deck</a></p>
+<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
+<p><a class="button" href="/adhd-home-reset/">See the ADHD Home Reset</a></p>
 </aside>
+
 <aside class="cta" id="free"><h2>Get the free printable ADHD task cards</h2>
 <p>Five ready-to-print cards that turn "clean the kitchen" into steps your brain can actually start. Free, no email, the PDF is a direct file.</p>
 <a class="button" href="/free-adhd-task-cards/">Get the free cards</a>
@@ -99,7 +100,7 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=location.pathname;save(incoming);stored=incoming}
+if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
 else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){

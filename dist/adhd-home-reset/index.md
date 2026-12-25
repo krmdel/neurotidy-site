@@ -6,9 +6,9 @@ Canonical URL: https://neurotidy.co/adhd-home-reset/
 
 # The ADHD Home Reset: 20 printable task cards and the guide
 
-By [Mara Ellery](/about/) · Last reviewed 21 December 2026
+By [Mara Ellery](/about/) · Last reviewed 25 December 2026
 
-$19 once 20 cards + guide 30-day refund
+$19 once 20 core cards + 3 bonus cards + guide 30-day refund
 
 [Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
 
@@ -18,11 +18,11 @@ $19 once 20 cards + guide 30-day refund
 
 *Printable cards, four to a page, with cut lines.*
 
-The ADHD Home Reset is a $19 deck of 20 printable task cards plus a short guide, built for people whose homes fall apart from how an ADHD brain handles starting, deciding and remembering. Each card lives where its task happens, breaks the job into a few steps, and has a bad-day version at the bottom so there is always a size of the task you can do.
+The ADHD Home Reset is a $19 kit of 20 core cards + 3 bonus cards plus a short guide, built for people whose homes fall apart from how an ADHD brain handles starting, deciding and remembering. Each card lives where its task happens, breaks the job into a few steps, and has a bad-day version at the bottom so there is always a size of the task you can do.
 
 ## What you get
 
-Twenty task cards and one guide, both as print-ready PDFs. The cards are set up four to an A4 sheet with dashed cut lines. The guide is short on purpose: why routines fail for ADHD brains, the five levers that quietly replace willpower, and six room-by-room playbooks, each with its own bad-day version.
+20 core cards + 3 bonus cards and one guide, as print-ready PDFs. The cards come as an A4 PDF and a US Letter PDF, four to a sheet with dashed cut lines, plus a phone-size PDF with one card per screen. The guide is short on purpose: why routines fail for ADHD brains, the five levers that quietly replace willpower, and six room-by-room playbooks, each with its own bad-day version.
 
 ![A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep, four to a page with cut lines]()
 
@@ -274,7 +274,7 @@ Every card carries a bad-day line. On hard days that line is the entire job, and
 
 |  | Free 5 cards | ADHD Home Reset ($19) |
 | --- | --- | --- |
-| Cards | 5 | 20 |
+| Cards | 5 | 20 core cards + 3 bonus cards |
 | Rooms | Kitchen, bathroom, clutter, motivation, recovery | Kitchen, laundry, bathroom, trash, clutter, mornings, evenings, plus motivation, time and bad days |
 | Guide | No | Yes: why routines fail, 5 levers, 6 room playbooks |
 | Bad-day version on every card | Yes | Yes |
