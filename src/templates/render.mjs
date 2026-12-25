@@ -207,6 +207,8 @@ const UPSELL_PATHS = new Set([
   "/adhd-chore-breakdown/",
   "/adhd-task-card-maker/",
   "/best-free-adhd-cleaning-tools/",
+  "/best-adhd-cleaning-cards-printables/",
+  "/tody-vs-sweepy-vs-printable-cards-adhd/",
   "/guides/",
   "/adhd-mess-types/",
 ]);
@@ -309,7 +311,7 @@ ${body}${/data-pdf=/.test(p.body) ? `\n<script data-download>document.addEventLi
 ${p.faq && p.faq.length && !/class="faq"/.test(p.body) ? `<section class="faq"><h2>FAQ</h2>\n${p.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join("\n")}</section>` : ""}
 ${p.end_box ? p.end_box.trim() : ""}
 ${showUpsell ? paidUpsell(cfg) : ""}
-${p.path === "/best-free-adhd-cleaning-tools/" ? `<p class="small">Or start free: <a href="/go/cmp-cards.html" data-event="click_bridge_cards_cmp">5 printable ADHD task cards, no email needed</a>.</p>` : ""}
+${["/best-free-adhd-cleaning-tools/", "/best-adhd-cleaning-cards-printables/", "/tody-vs-sweepy-vs-printable-cards-adhd/"].includes(p.path) ? `<p class="small">Or start free: <a href="/go/cmp-cards.html" data-event="click_bridge_cards_cmp">5 printable ADHD task cards, no email needed</a>.</p>` : ""}
 ${showFreeCta ? ctaFree(cfg) : ""}
 </main>
 ${footer(cfg)}`;
@@ -392,7 +394,7 @@ ${header(cfg)}
 <div class="grid">
 ${cards.map((a) => `<a class="card" href="/articles/${a.slug}.html"><b>${esc(a.title)}</b><span>${esc(a.description)}</span></a>`).join("\n")}
 </div>
-<p class="section-label"><a href="/guides/">All guides by room and trait</a> · <a href="/adhd-mess-types/">The four ADHD mess types</a> · <a href="/quiz.html">Mess type quiz</a> · <a href="/about/">About Neurotidy</a></p>
+<p class="section-label"><a href="/guides/">All guides by room and trait</a> · <a href="/adhd-mess-types/">The four ADHD mess types</a> · <a href="/quiz.html">Mess type quiz</a> · <a href="/best-free-adhd-cleaning-tools/">Tools compared</a> · <a href="/best-adhd-cleaning-cards-printables/">Cleaning cards compared</a> · <a href="/tody-vs-sweepy-vs-printable-cards-adhd/">Apps vs cards</a> · <a href="/about/">About Neurotidy</a></p>
 ${footer(cfg)}`;
 }
 

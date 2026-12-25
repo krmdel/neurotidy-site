@@ -96,6 +96,10 @@ Neurotidy makes printables and three small browser tools, all built on one rule:
 
 A general chatbot will happily break a chore into steps, and many people with ADHD use one exactly that way, sometimes with a photo of the room. It works. The trade-offs are that the answer changes every time, it tends to give you ten steps when you needed two, and the app you open it in is full of other things to do. If it works for you, keep it. If it does not, the tools above are narrower on purpose.
 
+## More comparisons
+
+If you are choosing paper, [printable ADHD cleaning cards, compared](/best-adhd-cleaning-cards-printables/) puts DIY index cards next to generic Etsy printables and the Neurotidy cards. If you are choosing between a cleaning app and a no-app path, [Tody vs Sweepy vs printable cards](/tody-vs-sweepy-vs-printable-cards-adhd/) covers subscriptions, phone friction and zero-screen task cards.
+
 ## FAQ
 
 ### What is the best free app for ADHD cleaning?

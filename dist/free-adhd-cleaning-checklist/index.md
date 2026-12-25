@@ -6,7 +6,17 @@ Canonical URL: https://neurotidy.co/free-adhd-cleaning-checklist/
 
 # Free printable ADHD cleaning checklist
 
-By [Mara Ellery](/about/) · Last reviewed 21 December 2026
+By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+
+**Two ways to start from this page:** print the free checklist, or get a card for every room.
+
+**Free:** the one-page ADHD cleaning checklist. Direct PDF, no email needed.
+
+[Download the free checklist](/go/checklist.html)
+
+**Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
+
+[See the ADHD Home Reset](/go/checklist-deck.html)
 
 This is a free printable ADHD cleaning checklist on one A4 page: six room resets with a timer each, a bad-day line under every reset, and a daily bare minimum at the bottom. Direct PDF, no email, no signup. The whole checklist is also written out below, so you can read it before you print anything.
 
@@ -16,7 +26,7 @@ This is a free printable ADHD cleaning checklist on one A4 page: six room resets
 
 Prefer the file itself? [Open the PDF directly](/free-adhd-cleaning-checklist/neurotidy-adhd-cleaning-checklist.pdf).
 
-The checklist gives each room one reset. The [ADHD Home Reset](/go/checklist-deck.html) turns each job into its own card, taped where it happens: 20 cards and a short guide, $19 once.
+The checklist gives each room one reset. The [ADHD Home Reset](/go/checklist-deck.html) turns each job into its own card, taped where it happens: 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
 
 ![The one-page ADHD cleaning checklist: six room resets with timers, each with a shaded bad-day line]()
 
@@ -114,7 +124,7 @@ The second difference is the shaded bad-day line under each reset. "Rinse one mu
 
 - On a day you cannot start, do the shaded bad-day line in one room and close the sheet. That is a completed day.
 
-If you want the same idea as separate cards that live where each task happens, the [free ADHD task cards](/free-adhd-task-cards/) cover dishes, showers, doom piles, body doubling and bad days one card at a time. If you want the whole house, the [ADHD Home Reset](/adhd-home-reset/) is the full 20-card deck.
+If you want the same idea as separate cards that live where each task happens, the [free ADHD task cards](/free-adhd-task-cards/) cover dishes, showers, doom piles, body doubling and bad days one card at a time. If you want the whole house, the [ADHD Home Reset](/adhd-home-reset/) is 20 core cards + 3 bonus cards and a short guide, $19 once. For a side-by-side of paper options, see [printable ADHD cleaning cards, compared](/best-adhd-cleaning-cards-printables/).
 
 ## FAQ
 
