@@ -10,7 +10,7 @@ By [Mara Ellery](/about/) · Last reviewed 25 December 2026
 
 $19 once 20 core cards + 3 bonus cards + guide 30-day refund
 
-[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
+[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
 
 30-day refund if the cards do not help: reply to your receipt.
 
@@ -318,7 +318,7 @@ No. You pay $19 once and the PDFs are yours. Print them as many times as you lik
 
 $19 once. 20 cards + guide. Instant PDF.
 
-[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?wanted=true&utm_source=site&utm_medium=product_page_end&utm_campaign=home_reset)
+[Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page_end&utm_campaign=home_reset)
 
 30-day refund if the cards do not help: reply to your receipt.
 
