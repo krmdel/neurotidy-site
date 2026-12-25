@@ -1,0 +1,54 @@
+{
+  "name": "tody-vs-sweepy-vs-printable-cards-adhd",
+  "path": "/tody-vs-sweepy-vs-printable-cards-adhd/",
+  "title": "Tody vs Sweepy vs printable ADHD cards",
+  "description": "Tody vs Sweepy vs printable ADHD cards: subscriptions and phone friction compared with zero-screen cards taped where the chore happens.",
+  "h1": "Tody vs Sweepy vs printable cards for ADHD cleaning",
+  "type": "page",
+  "nav_label": "Apps vs cards",
+  "no_cta": true,
+  "faq": [
+    {
+      "q": "Is Tody or Sweepy better for ADHD cleaning?",
+      "a": "Tody is stronger if you want to see what is due without a fixed rota. Sweepy is stronger if points, streaks and a shared household list keep you moving. Both live on a phone, so they help with remembering and less with starting once the lock screen is full of other apps."
+    },
+    {
+      "q": "What is a no-app ADHD cleaning alternative?",
+      "a": "Printable task cards taped where the chore happens. You read one line and do one line. There is no login, no notification and no subscription. Neurotidy has 5 free cards and a $19 kit of 20 core cards + 3 bonus cards."
+    },
+    {
+      "q": "Do Tody and Sweepy cost money?",
+      "a": "Both have a free starting tier. Tody Premium is listed at $9.99 a year, and household sync sits in Premium+. Sweepy Premium is listed at $3.99 a month or $19.99 a year. Prices change, so confirm in the app store before you subscribe."
+    },
+    {
+      "q": "Can I use an app and printable cards together?",
+      "a": "Yes. A schedule app can tell you which room is due. A printed card at the sink or the mirror can tell you the first step and the bad-day version. Many people keep both, and some drop the app once the cards are on the wall."
+    }
+  ],
+  "jsonld_extra": [
+    {
+      "@type": "ItemList",
+      "name": "Tody, Sweepy and printable ADHD task cards compared",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tody",
+          "url": "https://todyapp.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sweepy",
+          "url": "https://sweepy.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Neurotidy printable ADHD task cards",
+          "url": "/free-adhd-task-cards/"
+        }
+      ]
+    }
+  ]
+}

@@ -173,7 +173,7 @@ write("robots.txt", renderRobots(cfg));
 write("sitemap.xml", renderSitemap(cfg, entries));
 write("feed.xml", renderFeed(cfg, articles));
 if (cfg.legacy?.paths?.length) write("sitemap-legacy.xml", renderLegacySitemap(cfg, entries));
-const llmPages = listed.map((p) => ({ ...p, llms_section: [cfg.products.free_cards_page, cfg.products.free_checklist_page, cfg.products.free_planner_page, cfg.products.home_reset_page, "/free-adhd-tools/", "/best-free-adhd-cleaning-tools/", "/adhd-room-reset-timer/", "/adhd-chore-breakdown/", "/adhd-task-card-maker/"].includes(p.path) ? "resources" : "about" }));
+const llmPages = listed.map((p) => ({ ...p, llms_section: [cfg.products.free_cards_page, cfg.products.free_checklist_page, cfg.products.free_planner_page, cfg.products.home_reset_page, "/free-adhd-tools/", "/best-free-adhd-cleaning-tools/", "/best-adhd-cleaning-cards-printables/", "/tody-vs-sweepy-vs-printable-cards-adhd/", "/adhd-room-reset-timer/", "/adhd-chore-breakdown/", "/adhd-task-card-maker/"].includes(p.path) ? "resources" : "about" }));
 write("llms.txt", renderLlms(cfg, articles, llmPages));
 write("llms-full.txt", renderLlmsFull(cfg, articles, listed, sources));
 write("vercel.json", JSON.stringify({
@@ -188,7 +188,7 @@ write("vercel.json", JSON.stringify({
     { source: "/(.*).md", headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }, { key: "Vary", value: "Accept" }] },
   ],
 }, null, 2) + "\n");
-for (const f of ["style.css", "BingSiteAuth.xml", "d762449bf13f0503c58f46b2c9758ee4.txt"]) cpSync(path.join(SITE, f), path.join(DIST, f));
+for (const f of ["style.css", "BingSiteAuth.xml", "d762449bf13f0503c58f46b2c9758ee4.txt", "2104f20b2a8aee12a90c6feb2f20e755.txt"]) cpSync(path.join(SITE, f), path.join(DIST, f));
 const htmlFiles = [];
 const walkHtml = (dir) => { for (const f of readdirSync(dir)) { const p = path.join(dir, f); if (statSync(p).isDirectory()) walkHtml(p); else if (f.endsWith(".html") && !p.includes(`${path.sep}go${path.sep}`) && !p.includes(`${path.sep}tools${path.sep}`)) htmlFiles.push(p); } };
 walkHtml(DIST);

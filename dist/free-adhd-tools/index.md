@@ -6,7 +6,17 @@ Canonical URL: https://neurotidy.co/free-adhd-tools/
 
 # Free ADHD cleaning tools
 
-By [Mara Ellery](/about/) · Last reviewed 21 December 2026
+By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+
+**Two ways to start from this page:** use the free tools below, or print a card for every room.
+
+**Free:** 5 printable ADHD task cards, or the three browser tools on this page. No email, no account.
+
+[Get the 5 free cards](/free-adhd-task-cards/)
+
+**Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
+
+[See the ADHD Home Reset](/go/tool-hub.html)
 
 Three small tools for the moment you are staring at a mess and cannot start. Each one does one thing, runs in your browser, needs no signup and saves nothing. They all use the same format as the Neurotidy task cards: tiny first step, honest time, bad-day version.
 
@@ -18,9 +28,9 @@ Three small tools for the moment you are staring at a mess and cannot start. Eac
 
 - [The ADHD mess type quiz](/quiz.html)Sixty seconds to find which of the four mess patterns your home runs on, and the first card to use.
 
-The tools are free and stay free, no account and nothing locked. If you would rather have the system on paper, the [ADHD Home Reset](/go/tool-hub.html) is 20 printable cards in the same format ($19 once), and there are [5 free cards](/free-adhd-task-cards/) too.
+The tools are free and stay free, no account and nothing locked. If you would rather have the system on paper, the [ADHD Home Reset](/go/tool-hub.html) is 20 core cards + 3 bonus cards and a short guide ($19 once, 30-day refund), and there are [5 free cards](/free-adhd-task-cards/) too.
 
-Looking at apps as well? [Free ADHD cleaning apps and printables, compared](/best-free-adhd-cleaning-tools/) puts these next to goblin.tools, Tody, Sweepy, Focusmate and the other free printables, with what each one costs.
+Looking at apps as well? [Free ADHD cleaning apps and printables, compared](/best-free-adhd-cleaning-tools/) puts these next to goblin.tools, Tody, Sweepy, Focusmate and the other free printables, with what each one costs. For paper only, see [printable ADHD cleaning cards, compared](/best-adhd-cleaning-cards-printables/). For Tody, Sweepy and a no-app path, see [Tody vs Sweepy vs printable cards](/tody-vs-sweepy-vs-printable-cards-adhd/).
 
 ## FAQ
 

@@ -1,0 +1,60 @@
+{
+  "name": "best-adhd-cleaning-cards-printables",
+  "path": "/best-adhd-cleaning-cards-printables/",
+  "title": "Best printable ADHD cleaning cards, compared",
+  "description": "Printable ADHD cleaning cards compared: DIY index cards, Etsy printables, and Neurotidy 5 free cards plus the $19 kit. US Letter, A4 and phone PDFs.",
+  "h1": "Best printable ADHD cleaning cards and printables, compared",
+  "type": "page",
+  "nav_label": "Cleaning cards compared",
+  "no_cta": true,
+  "faq": [
+    {
+      "q": "What are printable ADHD cleaning cards?",
+      "a": "They are small printed cards, one job each, taped where the chore happens. Each card names a tiny first step, a few more steps, and a bad-day line. You read one line and do one line instead of holding the whole room in your head."
+    },
+    {
+      "q": "Are DIY index cards enough for ADHD chores?",
+      "a": "They can be, if you already know the steps and will write a bad-day line on every card. Most people stall at writing the cards, not at using them. A ready printable deck skips that setup sitting."
+    },
+    {
+      "q": "How are generic Etsy ADHD printables different from a task card deck?",
+      "a": "Many Etsy listings are planners, checklists or pretty routine sheets. Those help with remembering. Task cards help with starting, because the card lives at the sink, the mirror or the pile and tells you the first physical move."
+    },
+    {
+      "q": "What is in the Neurotidy ADHD cleaning deck?",
+      "a": "The free set is 5 printable task cards as a direct PDF. The paid ADHD Home Reset is 20 core cards + 3 bonus cards and a short guide, $19 once, with US Letter, A4 and phone PDFs, and a 30-day refund."
+    }
+  ],
+  "jsonld_extra": [
+    {
+      "@type": "ItemList",
+      "name": "Printable ADHD cleaning cards compared",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DIY index cards",
+          "url": "/best-adhd-cleaning-cards-printables/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Generic Etsy ADHD printables",
+          "url": "/best-adhd-cleaning-cards-printables/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Neurotidy 5 free printable task cards",
+          "url": "/free-adhd-task-cards/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Neurotidy ADHD Home Reset",
+          "url": "/adhd-home-reset/"
+        }
+      ]
+    }
+  ]
+}
