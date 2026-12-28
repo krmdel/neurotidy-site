@@ -36,6 +36,12 @@ Doom Piler, Floordrobe Keeper, Out-of-Sight, or Churn and Burn? Take the free 60
 
 Read your type straight away: [Doom Piler](/adhd-mess-types/doom-piler/), [Floordrobe Keeper](/adhd-mess-types/floordrobe-keeper/), [Out of Sight, Out of Mind](/adhd-mess-types/out-of-sight-out-of-mind/), [Churn and Burn](/adhd-mess-types/churn-and-burn/).
 
+## Pick my next reset card
+
+Sixty seconds. Choose a room and your energy, then get a 3-step reset card with a bad-day version. Free, no signup.
+
+[Open the room reset picker](/room-reset-picker/)
+
 Start here
 
 [The 5-minute ADHD evening cleaning reset (closing-shift method)A 5-minute ADHD cleaning reset is a closing shift for your home: timer, surfaces, sink, tomorrow's setup. Here's why it works and the checklist.](/articles/the-reset.html)
@@ -60,7 +66,7 @@ Start here
 [How to declutter a doom pile step by step (ADHD method)How to declutter a doom pile step by step with ADHD: one pile, a 10-minute timer, four boxes, no decisions. The sort that finally makes the pile shrink.](/articles/declutter-doom-pile-step-by-step.html)
 [What is the 1-3-5 rule for ADHD, and does it work for cleaning?The 1-3-5 rule for ADHD: one big task, three medium, five small per day. Where it comes from, why a capped list suits ADHD, and how to run it on a messy house.](/articles/1-3-5-rule-adhd.html)
 
-[All guides by room and trait](/guides/) · [The four ADHD mess types](/adhd-mess-types/) · [Mess type quiz](/quiz.html) · [Tools compared](/best-free-adhd-cleaning-tools/) · [Cleaning cards compared](/best-adhd-cleaning-cards-printables/) · [Apps vs cards](/tody-vs-sweepy-vs-printable-cards-adhd/) · [About Neurotidy](/about/)
+[All guides by room and trait](/guides/) · [The four ADHD mess types](/adhd-mess-types/) · [Mess type quiz](/quiz.html) · [Room reset picker](/room-reset-picker/) · [Tools compared](/best-free-adhd-cleaning-tools/) · [Cleaning cards compared](/best-adhd-cleaning-cards-printables/) · [Apps vs cards](/tody-vs-sweepy-vs-printable-cards-adhd/) · [About Neurotidy](/about/)
 
 ---
 

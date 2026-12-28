@@ -272,6 +272,8 @@ Late-diagnosed and self-identified ADHD adults who are tired of being told to tr
 
 Every card carries a bad-day line. On hard days that line is the entire job, and doing it counts as a full win. You are never failing the system. The system bends to the day you are having.
 
+Want one card before you print the deck? The [60-second room reset picker](/room-reset-picker/) asks for a room and your energy, then shows a 3-step reset with a bad-day version.
+
 ## Free five or the $19 deck?
 
 |  | Free 5 cards | ADHD Home Reset ($19) |

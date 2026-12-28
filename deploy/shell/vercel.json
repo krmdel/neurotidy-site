@@ -52,6 +52,16 @@
       "permanent": false
     },
     {
+      "source": "/go/reset",
+      "destination": "/go/reset.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/reset/",
+      "destination": "/go/reset.html",
+      "permanent": false
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

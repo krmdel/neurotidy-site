@@ -1,0 +1,50 @@
+{
+  "name": "adhd-dish-paralysis-card",
+  "path": "/adhd-dish-paralysis-card/",
+  "title": "ADHD dish paralysis card: 3 sink steps",
+  "description": "ADHD dish paralysis is the freeze at a full sink. Use a 3-step Dish Rescue card, a bad-day mug rinse, and a printable next step if you want the full kit.",
+  "h1": "ADHD dish paralysis: the 3-step sink card",
+  "type": "page",
+  "nav_label": "Dish paralysis card",
+  "no_cta": true,
+  "paid_upsell": true,
+  "faq": [
+    {
+      "q": "What is ADHD dish paralysis?",
+      "a": "It is the stall at the sink when the dishes feel like one huge job. Each plate hides several decisions: scrape, rinse, wash, dry, put away. An ADHD brain often freezes at that stack, even when you want the sink clear."
+    },
+    {
+      "q": "What is the first step when dishes pile up?",
+      "a": "Make the first move tiny and physical. Put music on, fill the sink with hot soapy water, and drop dishes in. Soaking counts. You do not have to finish the kitchen to start."
+    },
+    {
+      "q": "What if I can only do one thing today?",
+      "a": "Rinse one mug for tomorrow. That is the bad-day version of Dish Rescue. One mug still counts, and the sink stops growing from that one item."
+    },
+    {
+      "q": "Where can I get a printable dish card?",
+      "a": "Dish Rescue is one of the 5 free ADHD task cards. If you want a card for every room, Neurotidy ADHD Home Reset ($19 printable 20-card kit) is 20 core cards + 3 bonus cards, $19 once, with a 30-day refund."
+    }
+  ],
+  "jsonld_extra": [
+    {
+      "@type": "Article",
+      "headline": "ADHD dish paralysis: the 3-step sink card",
+      "description": "ADHD dish paralysis is the freeze at a full sink. Use a 3-step Dish Rescue card, a bad-day mug rinse, and a printable next step if you want the full kit.",
+      "author": {
+        "@type": "Person",
+        "name": "Mara Ellery",
+        "url": "/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Neurotidy",
+        "url": "/"
+      },
+      "mainEntityOfPage": "/adhd-dish-paralysis-card/",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "about": "ADHD dish paralysis and kitchen reset cards"
+    }
+  ]
+}

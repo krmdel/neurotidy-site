@@ -1,0 +1,50 @@
+{
+  "name": "adhd-doom-pile-reset",
+  "path": "/adhd-doom-pile-reset/",
+  "title": "ADHD doom pile reset: 3-step card",
+  "description": "An ADHD doom pile is a stack of delayed decisions. Use a 3-step reset card, a bad-day 3-object rule, and a printable next step if you want the full kit.",
+  "h1": "ADHD doom pile reset: the 3-step card",
+  "type": "page",
+  "nav_label": "Doom pile reset",
+  "no_cta": true,
+  "paid_upsell": true,
+  "faq": [
+    {
+      "q": "What is an ADHD doom pile?",
+      "a": "A doom pile is a stack of things you moved out of the way without deciding where they live. The pile grows because each object still needs a decision, and deciding is the expensive part."
+    },
+    {
+      "q": "How do you reset a doom pile with ADHD?",
+      "a": "Work one pile only. Put a trash bag and an empty box next to it. Obvious trash goes in the bag. Five things that already have a home go away. Everything else waits in the box. Stop when the timer ends."
+    },
+    {
+      "q": "What is the bad-day doom pile reset?",
+      "a": "Remove exactly 3 objects from the pile. That cracks the monument without asking you to finish the sort. Three objects still count as a full reset on a hard day."
+    },
+    {
+      "q": "Is there a printable doom pile card?",
+      "a": "Doom Pile Triage is one of the 5 free ADHD task cards. If you want a card for every room, Neurotidy ADHD Home Reset ($19 printable 20-card kit) is 20 core cards + 3 bonus cards, $19 once, with a 30-day refund."
+    }
+  ],
+  "jsonld_extra": [
+    {
+      "@type": "Article",
+      "headline": "ADHD doom pile reset: the 3-step card",
+      "description": "An ADHD doom pile is a stack of delayed decisions. Use a 3-step reset card, a bad-day 3-object rule, and a printable next step if you want the full kit.",
+      "author": {
+        "@type": "Person",
+        "name": "Mara Ellery",
+        "url": "/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Neurotidy",
+        "url": "/"
+      },
+      "mainEntityOfPage": "/adhd-doom-pile-reset/",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "about": "ADHD doom pile reset cards"
+    }
+  ]
+}

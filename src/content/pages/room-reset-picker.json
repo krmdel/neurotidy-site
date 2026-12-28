@@ -1,0 +1,61 @@
+{
+  "name": "room-reset-picker",
+  "path": "/room-reset-picker/",
+  "title": "60-second ADHD room reset card picker",
+  "description": "Pick a room and your energy in 60 seconds. Get a 3-step ADHD reset card with a bad-day version. Free, no signup, works on your phone.",
+  "h1": "Pick my next ADHD room reset card",
+  "type": "page",
+  "nav_label": "Room reset picker",
+  "no_cta": true,
+  "faq": [
+    {
+      "q": "How does the 60-second room reset picker work?",
+      "a": "Choose a room, then choose Low, Medium, or Stuck. The page shows a 3-step reset card for that pair, plus a bad-day line. You can copy the card or print it. Nothing is saved."
+    },
+    {
+      "q": "What do Low, Medium, and Stuck mean?",
+      "a": "Medium is a normal reset: three visible steps. Low shrinks each step so a tired day still moves the room. Stuck keeps the same room, but the first step is almost nothing, because starting is the part that froze."
+    },
+    {
+      "q": "Do I need an account or an app?",
+      "a": "No. It runs in your browser. You can share the page link with the room and energy in the address, and the card comes back the same way."
+    },
+    {
+      "q": "Where do I get more cards like this?",
+      "a": "The 5 free ADHD task cards are a direct PDF. If you want a card for every room, Neurotidy ADHD Home Reset ($19 printable 20-card kit) is 20 core cards + 3 bonus cards, $19 once, with a 30-day refund."
+    }
+  ],
+  "jsonld_extra": [
+    {
+      "@type": "WebApplication",
+      "name": "Neurotidy ADHD room reset picker",
+      "url": "/room-reset-picker/",
+      "description": "Free 60-second picker: choose a room and Low, Medium, or Stuck energy, then get a 3-step ADHD reset card with a bad-day version. No signup, nothing saved.",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any (runs in a web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Room and energy picker",
+        "3-step reset card",
+        "Bad-day version of every card",
+        "Copy or print the card"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Mara Ellery",
+        "url": "/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Neurotidy",
+        "url": "/"
+      }
+    }
+  ]
+}

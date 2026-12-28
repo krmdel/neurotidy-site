@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/free-adhd-tools/
 
 # Free ADHD cleaning tools
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **Two ways to start from this page:** use the free tools below, or print a card for every room.
 
@@ -19,6 +19,8 @@ By [Mara Ellery](/about/) · Last reviewed 25 December 2026
 [See the ADHD Home Reset](/go/tool-hub.html)
 
 Three small tools for the moment you are staring at a mess and cannot start. Each one does one thing, runs in your browser, needs no signup and saves nothing. They all use the same format as the Neurotidy task cards: tiny first step, honest time, bad-day version.
+
+- [The 60-second room reset picker](/room-reset-picker/)Pick a room and your energy. You get a 3-step reset card with a bad-day version, ready to copy or print.
 
 - [The 5-minute room reset timer](/adhd-room-reset-timer/)Pick a room. Five one-minute steps appear one at a time with a soft beep between them. Bad-day mode shrinks it to one step.
 

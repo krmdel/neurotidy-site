@@ -118,6 +118,12 @@ a.cite:hover{color:var(--accent)}
   body.print-cards #printsheet .taskcard{break-inside:avoid;border:1.5px dashed #999;margin:0;font-size:13px}
 }
 .tool-next{margin:4px 0 22px}
+.picker-status{min-height:1.4em}
+@media print{
+  body.print-picker header.site,body.print-picker footer.site,body.print-picker main>*:not(#p-print-area){display:none!important}
+  body.print-picker #p-print-area{display:block!important}
+  body.print-picker #p-print-area .taskcard{border:1.5px dashed #999;margin:0}
+}
 .startbox{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:14px 0 22px}
 .startbox p{margin:6px 0}
 .startbox .button{margin-right:6px}
