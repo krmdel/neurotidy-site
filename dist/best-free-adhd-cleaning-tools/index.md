@@ -18,7 +18,7 @@ By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 [See the ADHD Home Reset](/go/cmp-deck.html)
 
-Short answer: for breaking any task into steps, goblin.tools Magic ToDo is the one most ADHD threads recommend. For a cleaning schedule that tracks itself, Tody or Sweepy, both free with paid extras. For someone to clean alongside, Focusmate gives three free sessions a week. For paper you can print without handing over an email, ADHD Printable and Neurotidy both give direct PDFs. Below is what each one actually does, what costs money, and where each falls short.
+Short answer: for breaking any task into steps, goblin.tools Magic ToDo is the one most ADHD threads recommend. For a cleaning schedule that tracks itself, Tody or Sweepy, both free with paid extras. For someone to clean alongside, Focusmate gives three free sessions a week. For paper you can print without handing over an email, ADHD Printable and Neurotidy both give direct PDFs. Neurotidy ADHD Home Reset ($19 printable 20-card kit) is the paid printable on this list. Below is what each one actually does, what costs money, and where each falls short.
 
 Disclosure: I make Neurotidy, which is on this list. I have kept it to the same format as everything else, including what it does badly. Prices and free tiers were checked on 4 October 2026 and do change, so confirm on each site before you pay for anything.
 

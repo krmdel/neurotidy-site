@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 [See the ADHD Home Reset](/go/free-deck.html)
 
-These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.
+These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do. If the five cards fit, the next step is the Neurotidy ADHD Home Reset ($19 printable 20-card kit). Not sure which room to start with? The [60-second room reset picker](/room-reset-picker/) names one card for the room you are standing in.
 
 ## What these cards are
 
