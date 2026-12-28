@@ -34,8 +34,8 @@
 <body>
 <header class="site"><a href="/" class="brand">Neurotidy</a>
 <nav class="nav-links" aria-label="Primary">
-<a href="/adhd-home-reset/" class="nav-deck">20-Card Deck</a>
-<a href="/free-adhd-task-cards/" class="nav-cta">Free ADHD task cards</a>
+<a href="/adhd-home-reset/" class="nav-deck" data-event="click_nav_deck">20-Card Deck</a>
+<a href="/free-adhd-task-cards/" class="nav-cta" data-event="click_nav_cards">Free ADHD task cards</a>
 </nav></header>
 <main class="article page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Mess types</span></nav>
@@ -97,8 +97,11 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
-else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
+if(!stored.landing_page){
+  if(hit) KEYS.forEach(function(k){if(incoming[k]) stored[k]=incoming[k]});
+  stored.landing_page=location.pathname;
+  save(stored);
+}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){
   try{

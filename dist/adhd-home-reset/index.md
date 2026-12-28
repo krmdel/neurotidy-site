@@ -6,9 +6,9 @@ Canonical URL: https://neurotidy.co/adhd-home-reset/
 
 # The ADHD Home Reset: 20 printable task cards and the guide
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
-$19 once 20 core cards + 3 bonus cards + guide 30-day refund
+$19 once 20 core cards + 3 bonus cards + guide Instant download 30-day refund
 
 [Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
 
@@ -22,7 +22,7 @@ The ADHD Home Reset is a $19 kit of 20 core cards + 3 bonus cards plus a short g
 
 ## What you get
 
-20 core cards + 3 bonus cards and one guide, as print-ready PDFs. The cards come as an A4 PDF and a US Letter PDF, four to a sheet with dashed cut lines, plus a phone-size PDF with one card per screen. The guide is short on purpose: why routines fail for ADHD brains, the five levers that quietly replace willpower, and six room-by-room playbooks, each with its own bad-day version.
+20 core cards + 3 bonus cards and one guide, as print-ready PDFs. The cards come as an A4 PDF and a US Letter PDF, four to a sheet with dashed cut lines, plus a phone-size PDF with one card per screen. Instant download after you pay. The 3 bonus cards are Re-Entry Protocol for the day after a missed one, The Repair Loop for a chore that keeps breaking, and Do It Weird for when the usual way keeps failing. The guide is short on purpose: why routines fail for ADHD brains, the five levers that quietly replace willpower, and six room-by-room playbooks, each with its own bad-day version.
 
 ![A printed sheet from the ADHD Home Reset: the how-to card, Dish Rescue, Dishwasher Flip and Counter Sweep, four to a page with cut lines]()
 
@@ -268,6 +268,8 @@ Late-diagnosed and self-identified ADHD adults who are tired of being told to tr
 
 - **Motivation, time and bad days:** Body Double Call, Timer Sprint, The Reward Sandwich, the Time-Truth List and The Bad-Day Floor.
 
+- **Bonus cards:** Re-Entry Protocol, The Repair Loop and Do It Weird.
+
 Every card carries a bad-day line. On hard days that line is the entire job, and doing it counts as a full win. You are never failing the system. The system bends to the day you are having.
 
 ## Free five or the $19 deck?
@@ -316,7 +318,7 @@ No. You pay $19 once and the PDFs are yours. Print them as many times as you lik
 
 ## Ready for the full deck?
 
-$19 once. 20 cards + guide. Instant PDF.
+$19 once. 20 core cards + 3 bonus cards + guide. Instant download. A4, US Letter and phone PDFs. 30-day refund.
 
 [Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page_end&utm_campaign=home_reset)
 

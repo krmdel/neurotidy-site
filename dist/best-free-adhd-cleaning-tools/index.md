@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/best-free-adhd-cleaning-tools/
 
 # Free ADHD cleaning apps and printables, compared
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **If you want something to print today:** Neurotidy has two printable options on this list. Both are below, with what each one is for.
 
@@ -30,7 +30,7 @@ Disclosure: I make Neurotidy, which is on this list. I have kept it to the same 
 | Focusmate | Video body doubling sessions | 3 sessions a week | From $8 a month billed yearly for unlimited | Starting when you cannot start alone |
 | ADHD Printable | Free PDF planners and checklists | All printables, no email | None listed | A wide choice of planner layouts |
 | Honestly ADHD | ADHD blog with downloads and a shop | A cleaning checklist | Planners and spreadsheets in their shop | Reading about ADHD alongside the printable |
-| Neurotidy | Printables and three browser tools for the home | Checklist, planner and 5 task cards as direct PDFs; room reset timer, chore breakdown, card maker | A 20-card printable deck, $19 once | Tiny first steps and a bad-day version of every task |
+| Neurotidy | Printables and three browser tools for the home | Checklist, planner and 5 task cards as direct PDFs; room reset timer, chore breakdown, card maker | 20 core cards + 3 bonus cards and a short guide, $19 once | Tiny first steps and a bad-day version of every task |
 
 ## How do you pick a free ADHD cleaning tool?
 

@@ -22,7 +22,7 @@
 {"@context":"https://schema.org","@type":"Organization","@id":"https://neurotidy.co/#organization","name":"Neurotidy","legalName":"Neurotidy","alternateName":["Neuro Tidy","neuro.tidy"],"url":"https://neurotidy.co/","logo":"https://neurotidy.co/brand/neurotidy-logo.png","image":"https://neurotidy.co/images/og-free-cards.jpg","description":"Neurotidy makes free printable ADHD task cards, a free ADHD cleaning checklist and weekly cleaning planner, three free browser tools (a room reset timer, a chore breakdown and a task card maker), and plain-language guides for cleaning your home with ADHD, written under the pen name Mara Ellery at neurotidy.co.","disambiguatingDescription":"Neurotidy (neurotidy.co) is not the NeuroTyde supplement. Neurotidy is an ADHD home-cleaning resource: printable task cards, a printable cleaning checklist and guides. It is not a developer tool, code analyzer or supplement, and it is unrelated to the 'neurotidy' Python package.","email":"neurotidy@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"neurotidy@gmail.com","url":"https://neurotidy.co/contact/","availableLanguage":"English"},"knowsAbout":["ADHD cleaning","executive dysfunction and housework","doom piles","body doubling","ADHD task cards","ADHD cleaning checklist"],"sameAs":["https://www.instagram.com/neuro.tidy/","https://www.tiktok.com/@neuro.tidy","https://www.youtube.com/@Neurotidy","https://www.reddit.com/user/recovering_doompiler/","https://github.com/krmdel/neurotidy-site","https://neurotidy.gumroad.com/"],"founder":{"@type":"Person","name":"Mara Ellery","url":"https://neurotidy.co/about/","email":"neurotidy@gmail.com"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Tody vs Sweepy vs printable ADHD cards","description":"Tody vs Sweepy vs printable ADHD cards: subscriptions and phone friction compared with zero-screen cards taped where the chore happens.","url":"https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/","dateModified":"2026-12-25","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Neurotidy","url":"https://neurotidy.co/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Tody vs Sweepy vs printable ADHD cards","description":"Tody vs Sweepy vs printable ADHD cards: subscriptions and phone friction compared with zero-screen cards taped where the chore happens.","url":"https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/","dateModified":"2026-12-28","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Neurotidy","url":"https://neurotidy.co/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://neurotidy.co/"},{"@type":"ListItem","position":2,"name":"Apps vs cards","item":"https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/"}]}
@@ -37,13 +37,13 @@
 <body>
 <header class="site"><a href="/" class="brand">Neurotidy</a>
 <nav class="nav-links" aria-label="Primary">
-<a href="/adhd-home-reset/" class="nav-deck">20-Card Deck</a>
-<a href="/free-adhd-task-cards/" class="nav-cta">Free ADHD task cards</a>
+<a href="/adhd-home-reset/" class="nav-deck" data-event="click_nav_deck">20-Card Deck</a>
+<a href="/free-adhd-task-cards/" class="nav-cta" data-event="click_nav_cards">Free ADHD task cards</a>
 </nav></header>
 <main class="article page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Apps vs cards</span></nav>
 <h1>Tody vs Sweepy vs printable cards for ADHD cleaning</h1>
-<p class="byline">By <a href="/about/">Mara Ellery</a> · Last reviewed 25 December 2026</p>
+<p class="byline">By <a href="/about/">Mara Ellery</a> · Last reviewed 28 December 2026</p>
 <aside class="bridge" id="bridge-top">
 <p><strong>If you want something to print today:</strong> Neurotidy has two printable options. Both are below, with what each one is for.</p>
 <div class="bridge-paths">
@@ -61,8 +61,8 @@
 <div class="tablewrap"><table>
 <thead><tr><th>Option</th><th>What it is</th><th>Cost</th><th>Where it lives</th><th>Best for</th></tr></thead>
 <tbody>
-<tr><td><a href="https://todyapp.com/" rel="noopener">Tody</a></td><td>Cleaning schedule app that tracks how overdue each area is</td><td>Core plan free. Premium $9.99 a year. Household sync in Premium+, from $25 a year</td><td>Phone app, with notifications</td><td>Seeing which room is due without a fixed weekly rota</td></tr>
-<tr><td><a href="https://sweepy.com/" rel="noopener">Sweepy</a></td><td>Gamified cleaning schedule with points and household lists</td><td>Free download. Premium $3.99 a month or $19.99 a year</td><td>Phone app, with notifications</td><td>People who like streaks, points and a shared daily list</td></tr>
+<tr><td><a href="https://todyapp.com/" rel="noopener" target="_blank">Tody</a></td><td>Cleaning schedule app that tracks how overdue each area is</td><td>Core plan free. Premium $9.99 a year. Household sync in Premium+, from $25 a year</td><td>Phone app, with notifications</td><td>Seeing which room is due without a fixed weekly rota</td></tr>
+<tr><td><a href="https://sweepy.com/" rel="noopener" target="_blank">Sweepy</a></td><td>Gamified cleaning schedule with points and household lists</td><td>Free download. Premium $3.99 a month or $19.99 a year</td><td>Phone app, with notifications</td><td>People who like streaks, points and a shared daily list</td></tr>
 <tr><td>Neurotidy printable cards</td><td>Task cards taped where the chore happens, each with a bad-day line</td><td>5 cards free. Full kit $19 once, 30-day refund. No subscription</td><td>Paper on the sink, mirror or pile. Phone PDF if you want it</td><td>Starting the job without unlocking a phone</td></tr>
 </tbody>
 </table></div>
@@ -129,8 +129,11 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
-else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
+if(!stored.landing_page){
+  if(hit) KEYS.forEach(function(k){if(incoming[k]) stored[k]=incoming[k]});
+  stored.landing_page=location.pathname;
+  save(stored);
+}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){
   try{

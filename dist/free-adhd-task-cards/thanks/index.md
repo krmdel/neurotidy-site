@@ -34,7 +34,7 @@ If you would rather have the week decided for you, the [free cleaning planner](/
 
 ## If the five cards help
 
-These five are a sample of the [ADHD Home Reset](/adhd-home-reset/). The full deck is 20 cards for kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, plus a short guide on why routines fail and what to use instead of willpower. It costs $19, once, with no subscription. If the free cards do not click, the deck will not either, so print one card before you spend anything.
+These five are a sample of the [ADHD Home Reset](/adhd-home-reset/). The full kit is 20 core cards + 3 bonus cards for kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, plus a short guide on why routines fail and what to use instead of willpower. It costs $19, once, with no subscription. Instant download, 30-day refund. If the free cards do not click, the deck will not either, so print one card before you spend anything.
 
 [See the $19 deck](/go/cards-thanks.html)
 

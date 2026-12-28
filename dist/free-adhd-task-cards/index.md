@@ -6,9 +6,7 @@ Canonical URL: https://neurotidy.co/free-adhd-task-cards/
 
 # 5 free printable ADHD task cards, no email needed
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
-
-These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.
+By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **Free:** the 5 cards on this page, as a direct PDF. No email needed.
 
@@ -17,6 +15,8 @@ These are five free printable ADHD task cards: one each for dishes, showers, doo
 **Want every room covered?** The ADHD Home Reset: 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
 [See the ADHD Home Reset](/go/free-deck.html)
+
+These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.
 
 ## What these cards are
 

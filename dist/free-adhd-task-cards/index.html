@@ -22,7 +22,7 @@
 {"@context":"https://schema.org","@type":"Organization","@id":"https://neurotidy.co/#organization","name":"Neurotidy","legalName":"Neurotidy","alternateName":["Neuro Tidy","neuro.tidy"],"url":"https://neurotidy.co/","logo":"https://neurotidy.co/brand/neurotidy-logo.png","image":"https://neurotidy.co/images/og-free-cards.jpg","description":"Neurotidy makes free printable ADHD task cards, a free ADHD cleaning checklist and weekly cleaning planner, three free browser tools (a room reset timer, a chore breakdown and a task card maker), and plain-language guides for cleaning your home with ADHD, written under the pen name Mara Ellery at neurotidy.co.","disambiguatingDescription":"Neurotidy (neurotidy.co) is not the NeuroTyde supplement. Neurotidy is an ADHD home-cleaning resource: printable task cards, a printable cleaning checklist and guides. It is not a developer tool, code analyzer or supplement, and it is unrelated to the 'neurotidy' Python package.","email":"neurotidy@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"neurotidy@gmail.com","url":"https://neurotidy.co/contact/","availableLanguage":"English"},"knowsAbout":["ADHD cleaning","executive dysfunction and housework","doom piles","body doubling","ADHD task cards","ADHD cleaning checklist"],"sameAs":["https://www.instagram.com/neuro.tidy/","https://www.tiktok.com/@neuro.tidy","https://www.youtube.com/@Neurotidy","https://www.reddit.com/user/recovering_doompiler/","https://github.com/krmdel/neurotidy-site","https://neurotidy.gumroad.com/"],"founder":{"@type":"Person","name":"Mara Ellery","url":"https://neurotidy.co/about/","email":"neurotidy@gmail.com"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Free printable ADHD task cards: 5 PDF cards, no email needed","description":"Five free printable ADHD task cards for dishes, showers, doom piles, body doubling and bad days. Three or four steps each, plus a bad-day line. Direct PDF.","url":"https://neurotidy.co/free-adhd-task-cards/","dateModified":"2026-12-25","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Neurotidy","url":"https://neurotidy.co/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Free printable ADHD task cards: 5 PDF cards, no email needed","description":"Five free printable ADHD task cards for dishes, showers, doom piles, body doubling and bad days. Three or four steps each, plus a bad-day line. Direct PDF.","url":"https://neurotidy.co/free-adhd-task-cards/","dateModified":"2026-12-28","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Neurotidy","url":"https://neurotidy.co/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://neurotidy.co/"},{"@type":"ListItem","position":2,"name":"Free cards","item":"https://neurotidy.co/free-adhd-task-cards/"}]}
@@ -40,15 +40,13 @@
 <body>
 <header class="site"><a href="/" class="brand">Neurotidy</a>
 <nav class="nav-links" aria-label="Primary">
-<a href="/adhd-home-reset/" class="nav-deck">20-Card Deck</a>
-<a href="/free-adhd-task-cards/" class="nav-cta">Free ADHD task cards</a>
+<a href="/adhd-home-reset/" class="nav-deck" data-event="click_nav_deck">20-Card Deck</a>
+<a href="/free-adhd-task-cards/" class="nav-cta" data-event="click_nav_cards">Free ADHD task cards</a>
 </nav></header>
 <main class="article page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Free cards</span></nav>
 <h1>5 free printable ADHD task cards, no email needed</h1>
-<p class="byline">By <a href="/about/">Mara Ellery</a> · Last reviewed 25 December 2026</p>
-<p class="lede">These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.</p>
-
+<p class="byline">By <a href="/about/">Mara Ellery</a> · Last reviewed 28 December 2026</p>
 <aside class="bridge" id="bridge-top">
 <div class="bridge-paths">
 <div class="bridge-path"><p><strong>Free:</strong> the 5 cards on this page, as a direct PDF. No email needed.</p>
@@ -57,6 +55,8 @@
 <p><a class="button secondary" href="/go/free-deck.html" data-event="click_bridge_deck_free">See the ADHD Home Reset</a></p></div>
 </div>
 </aside>
+
+<p class="lede">These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do.</p>
 
 <section>
 <h2>What these cards are</h2>
@@ -191,8 +191,11 @@ function read(){try{return JSON.parse(sessionStorage.getItem(STORE)||"{}")||{}}c
 function save(o){try{sessionStorage.setItem(STORE,JSON.stringify(o))}catch(e){}}
 var stored=read(),params=new URLSearchParams(location.search),incoming={},hit=false;
 KEYS.forEach(function(k){var v=params.get(k);if(v){incoming[k]=v;hit=true}});
-if(!stored.utm_source&&!stored.utm_medium&&!stored.utm_campaign&&!stored.ttclid&&!stored.fbclid&&hit){incoming.landing_page=stored.landing_page||location.pathname;save(incoming);stored=incoming}
-else if(!stored.landing_page){stored.landing_page=location.pathname;save(stored)}
+if(!stored.landing_page){
+  if(hit) KEYS.forEach(function(k){if(incoming[k]) stored[k]=incoming[k]});
+  stored.landing_page=location.pathname;
+  save(stored);
+}
 function paidGumroad(u){return /gumroad\.com$/i.test(u.hostname)&&/adhd-home-reset/.test(u.pathname)}
 function decorate(href,placement){
   try{
