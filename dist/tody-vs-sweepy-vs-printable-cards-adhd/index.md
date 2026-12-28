@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/
 
 # Tody vs Sweepy vs printable cards for ADHD cleaning
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **If you want something to print today:** Neurotidy has two printable options. Both are below, with what each one is for.
 
