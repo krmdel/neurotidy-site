@@ -122,6 +122,26 @@
       "permanent": false
     },
     {
+      "source": "/go/pin-new",
+      "destination": "/go/pin-new.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/pin-new/",
+      "destination": "/go/pin-new.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/tt-cap",
+      "destination": "/go/tt-cap.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/tt-cap/",
+      "destination": "/go/tt-cap.html",
+      "permanent": false
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
