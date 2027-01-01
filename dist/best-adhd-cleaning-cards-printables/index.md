@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/cmp-deck.html)
 
 Short answer: DIY index cards work if you will write the steps yourself. Generic Etsy printables are a mixed bag of planners, checklists and pretty routine sheets. Neurotidy gives you 5 free printable ADHD task cards as a direct PDF, or the $19 ADHD Home Reset with 20 core cards + 3 bonus cards and a short guide. Below is what each option actually asks of you, what it costs, and where it falls short.
 
@@ -45,7 +45,7 @@ If you are also weighing apps, [Tody vs Sweepy vs printable cards](/tody-vs-swee
 
 **The printed cards, if you want them:** the 5 free Neurotidy cards are a direct PDF with no email needed. If you want a card for every room, the ADHD Home Reset has 20 core cards + 3 bonus cards and a short guide, $19 once, with a 30-day refund.
 
-[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/buy).
+[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/cmp-deck.html).
 
 ## DIY index cards
 
@@ -67,7 +67,7 @@ The [5 free ADHD task cards](/free-adhd-task-cards/) are a direct PDF: dishes, s
 
 ## Neurotidy ADHD Home Reset, the $19 kit
 
-The [ADHD Home Reset](/go/buy) is 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. You get US Letter, A4 and phone PDFs. Cards cover kitchen, laundry, bathroom, trash, doom piles, mornings, evenings and bad days. Every card has a bad-day version. Print at home as many times as you want. There is no subscription and no app.
+The [ADHD Home Reset](/go/cmp-deck.html) is 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. You get US Letter, A4 and phone PDFs. Cards cover kitchen, laundry, bathroom, trash, doom piles, mornings, evenings and bad days. Every card has a bad-day version. Print at home as many times as you want. There is no subscription and no app.
 
 The short guide is there for the days the cards are not enough on their own: why routines fail, and a room-by-room way back in. Start with one card in one room. Unused cards are a menu, not a backlog.
 

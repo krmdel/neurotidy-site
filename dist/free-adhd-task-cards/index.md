@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/free-deck.html)
 
 These are five free printable ADHD task cards: one each for dishes, showers, doom piles, body doubling and bad days. Each card turns a task your brain refuses to start into three or four steps, and the last line of every card is the bad-day version, so there is always a size of the job you can actually do. If the five cards fit, the next step is the Neurotidy ADHD Home Reset ($19 $12$19 printable 20-card kit). Not sure which room to start with? The [60-second room reset picker](/room-reset-picker/) names one card for the room you are standing in.
 
@@ -136,7 +136,7 @@ If you want to know why this works better than willpower, the [5-minute reset](/
 
 **If these five fit how you work:** the ADHD Home Reset adds cards for laundry, trash, mornings and evenings, plus a short guide. It is 20 core cards + 3 bonus cards, $19 $12$19 once, with a 30-day refund.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/free-deck.html)
 
 ## What's next if these help
 

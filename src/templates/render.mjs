@@ -381,7 +381,7 @@ ${header(cfg)}
 <p><a class="button" href="/free-adhd-task-cards/" data-event="click_bridge_cards_home">Get the 5 free cards</a></p></div>
 <div class="bridge-path"><p><strong>${nyPrice()} once:</strong> The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.</p>
 ${nyNotice()}
-<p><a class="button secondary" href="/go/buy" data-event="click_bridge_deck_home">See the ADHD Home Reset</a></p></div>
+<p><a class="button secondary" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a></p></div>
 </div>
 </section>
 
@@ -396,7 +396,7 @@ ${nyNotice()}
 <h2>The ADHD Home Reset</h2>
 <p>${nyPrice()} once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.</p>
 ${nyNotice()}
-<a class="button" href="/go/buy" data-event="click_bridge_deck_home">See the ADHD Home Reset</a>
+<a class="button" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a>
 </aside>
 
 <aside class="cta" id="quiz" style="max-width:720px;margin:8px auto 0;">

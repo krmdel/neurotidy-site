@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/planner-deck.html)
 
 This is a free printable ADHD cleaning planner on one A4 page: a week laid out as one 10-minute reset a day, each with a theme, a named first step and a bad-day line, plus an energy selector at the top and a daily bare minimum at the bottom. Direct PDF, no email, no signup. The whole week is written out below, so you can read it before you print anything.
 
@@ -26,7 +26,7 @@ This is a free printable ADHD cleaning planner on one A4 page: a week laid out a
 
 Prefer the file itself? [Open the PDF directly](/free-adhd-cleaning-planner/neurotidy-adhd-cleaning-planner.pdf). Already have it? The [next step](/free-adhd-cleaning-planner/thanks/) is optional.
 
-The planner tells you which room. The [ADHD Home Reset](/go/buy) cards tell you what to do once you're standing in it: 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
+The planner tells you which room. The [ADHD Home Reset](/go/planner-deck.html) cards tell you what to do once you're standing in it: 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
 
 ## Get the planner one day at a time
 

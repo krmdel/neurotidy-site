@@ -14,7 +14,7 @@ Not willpower. Not shame. 5-minute resets and plain guides built from real ADHD 
 
 New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/home-deck.html)
 
 ## Get the free printable ADHD task cards
 
@@ -30,7 +30,7 @@ $19 $12$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable
 
 New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/home-deck.html)
 
 ## What's your ADHD mess type?
 

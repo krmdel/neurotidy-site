@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/go/buy)
+[See the ADHD Home Reset](/go/checklist-deck.html)
 
 This is a free printable ADHD cleaning checklist on one A4 page: six room resets with a timer each, a bad-day line under every reset, and a daily bare minimum at the bottom. Direct PDF, no email, no signup. The whole checklist is also written out below, so you can read it before you print anything.
 
@@ -26,7 +26,7 @@ This is a free printable ADHD cleaning checklist on one A4 page: six room resets
 
 Prefer the file itself? [Open the PDF directly](/free-adhd-cleaning-checklist/neurotidy-adhd-cleaning-checklist.pdf).
 
-The checklist gives each room one reset. The [ADHD Home Reset](/go/buy) turns each job into its own card, taped where it happens: 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
+The checklist gives each room one reset. The [ADHD Home Reset](/go/checklist-deck.html) turns each job into its own card, taped where it happens: 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
 
 ![The one-page ADHD cleaning checklist: six room resets with timers, each with a shaded bad-day line]()
 
