@@ -5,6 +5,13 @@ const abs = (cfg, p) => (p.startsWith("http") ? p : cfg.origin + p);
 const jsonld = (obj) => `<script type="application/ld+json">\n${JSON.stringify(obj)}\n</script>`;
 const fmtDate = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
+// Temporary New Year price. Remove .ny-price nodes and this helper after 2027-01-03.
+const NY_ENDS = "2027-01-03T04:59:00Z";
+const NY_PRICE_PATHS = new Set(["/adhd-home-reset/", "/free-adhd-task-cards/", "/free-adhd-task-cards/thanks/"]);
+export const nyPrice = () => `<span class="ny-price" data-ends="${NY_ENDS}"><span class="ny-price-sale"><s>$19</s> $12</span><span class="ny-price-regular">$19</span></span>`;
+export const nyNotice = () => `<p class="ny-price ny-price-notice" data-ends="${NY_ENDS}">New Year price: $12 until Jan 2, 11:59 PM ET, then $19.</p>`;
+export const nyPriceScript = () => `<script data-ny-price>(function(){var nodes=document.querySelectorAll(".ny-price[data-ends]");if(!nodes.length)return;var ends=Date.parse(nodes[0].getAttribute("data-ends"));if(!isFinite(ends)||Date.now()<ends)return;nodes.forEach(function(el){if(el.classList.contains("ny-price-notice"))el.hidden=true;else el.classList.add("ny-price-ended")});})();</script>`;
+
 export const GROUP_LABELS = {
   method: "Methods and routines", kitchen: "Kitchen", bedroom: "Bedroom and clothes", laundry: "Laundry",
   clutter: "Doom piles and clutter", mind: "How the ADHD brain does chores", bathroom: "Bathroom",
@@ -192,11 +199,11 @@ const ctaFree = (cfg) => `<aside class="cta" id="free"><h2>Get the free printabl
 <a class="button" href="${cfg.products.free_cards_page}">Get the free cards</a>
 ${emailSlot("guide-end")}</aside>`;
 
-export const paidUpsell = (cfg) => `<aside class="upsell" id="deck-upsell">
+export const paidUpsell = (cfg, { sale = false } = {}) => `<aside class="upsell" id="deck-upsell">
 <p class="upsell-kicker">Paid deck</p>
 <h2>ADHD Home Reset</h2>
-<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
-<p><a class="button" href="${cfg.products.home_reset_page}">See the ADHD Home Reset</a></p>
+<p>${sale ? `${nyPrice()} once` : "$19 once"}. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.</p>
+<p><a class="button" href="/go/buy">See the ADHD Home Reset</a></p>
 </aside>`;
 
 const UPSELL_PATHS = new Set([
@@ -316,7 +323,7 @@ ${p.byline === false ? "" : `<p class="byline">By <a href="${cfg.author.path}">$
 ${body}${/data-pdf=/.test(p.body) ? `\n<script data-download>document.addEventListener("click",function(e){var d=e.target.closest("a[data-pdf]");if(!d||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var pdf=d.getAttribute("data-pdf");if(!pdf)return;var w=null;try{w=window.open(pdf,"_blank")}catch(err){w=null}e.preventDefault();if(!w||w.closed){var a=document.createElement("a");a.href=pdf;a.setAttribute("download","");a.rel="noopener";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){location.href=d.href},400);return}location.href=d.href});</script>` : ""}
 ${p.faq && p.faq.length && !/class="faq"/.test(p.body) ? `<section class="faq"><h2>FAQ</h2>\n${p.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join("\n")}</section>` : ""}
 ${p.end_box ? p.end_box.trim() : ""}
-${showUpsell ? paidUpsell(cfg) : ""}
+${showUpsell ? paidUpsell(cfg, { sale: NY_PRICE_PATHS.has(p.path) }) : ""}${NY_PRICE_PATHS.has(p.path) ? `\n${nyPriceScript()}` : ""}
 ${["/best-free-adhd-cleaning-tools/", "/best-adhd-cleaning-cards-printables/", "/tody-vs-sweepy-vs-printable-cards-adhd/"].includes(p.path) ? `<p class="small">Or start free: <a href="/go/cmp-cards.html" data-event="click_bridge_cards_cmp">5 printable ADHD task cards, no email needed</a>.</p>` : ""}
 ${showFreeCta ? ctaFree(cfg) : ""}
 </main>
@@ -372,8 +379,9 @@ ${header(cfg)}
 <div class="bridge-paths" id="hero-paths" style="max-width:720px;margin:18px auto 0;text-align:left;">
 <div class="bridge-path"><p><strong>Free:</strong> 5 printable ADHD task cards. Direct PDF, no email needed.</p>
 <p><a class="button" href="/free-adhd-task-cards/" data-event="click_bridge_cards_home">Get the 5 free cards</a></p></div>
-<div class="bridge-path"><p><strong>$19 once:</strong> The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.</p>
-<p><a class="button secondary" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a></p></div>
+<div class="bridge-path"><p><strong>${nyPrice()} once:</strong> The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.</p>
+${nyNotice()}
+<p><a class="button secondary" href="/go/buy" data-event="click_bridge_deck_home">See the ADHD Home Reset</a></p></div>
 </div>
 </section>
 
@@ -386,8 +394,9 @@ ${header(cfg)}
 <aside class="cta upsell" id="deck" style="max-width:720px;margin:8px auto 0;">
 <p class="upsell-kicker">Paid deck</p>
 <h2>The ADHD Home Reset</h2>
-<p>$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.</p>
-<a class="button" href="/go/home-deck.html" data-event="click_bridge_deck_home">See the ADHD Home Reset</a>
+<p>${nyPrice()} once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.</p>
+${nyNotice()}
+<a class="button" href="/go/buy" data-event="click_bridge_deck_home">See the ADHD Home Reset</a>
 </aside>
 
 <aside class="cta" id="quiz" style="max-width:720px;margin:8px auto 0;">
@@ -401,6 +410,7 @@ ${header(cfg)}
 <p>Sixty seconds. Choose a room and your energy, then get a 3-step reset card with a bad-day version. Free, no signup.</p>
 <a class="button" href="/room-reset-picker/" data-event="click_bridge_picker_home">Open the room reset picker</a>
 </aside>
+${nyPriceScript()}
 
 <p class="section-label">Start here</p>
 <div class="grid">

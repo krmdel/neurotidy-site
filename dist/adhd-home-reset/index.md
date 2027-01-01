@@ -6,9 +6,11 @@ Canonical URL: https://neurotidy.co/adhd-home-reset/
 
 # The ADHD Home Reset: 20 printable task cards and the guide
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
-$19 once 20 core cards + 3 bonus cards + guide Instant download 30-day refund
+$19 $12$19 once 20 core cards + 3 bonus cards + guide Instant download 30-day refund
+
+New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
 [Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page&utm_campaign=home_reset)
 
@@ -18,7 +20,7 @@ $19 once 20 core cards + 3 bonus cards + guide Instant download 30-day refund
 
 *Printable cards, four to a page, with cut lines.*
 
-The ADHD Home Reset is a $19 kit of 20 core cards + 3 bonus cards plus a short guide, built for people whose homes fall apart from how an ADHD brain handles starting, deciding and remembering. Each card lives where its task happens, breaks the job into a few steps, and has a bad-day version at the bottom so there is always a size of the task you can do.
+The ADHD Home Reset is a $19 $12$19 kit of 20 core cards + 3 bonus cards plus a short guide, built for people whose homes fall apart from how an ADHD brain handles starting, deciding and remembering. Each card lives where its task happens, breaks the job into a few steps, and has a bad-day version at the bottom so there is always a size of the task you can do.
 
 ## What you get
 
@@ -274,15 +276,15 @@ Every card carries a bad-day line. On hard days that line is the entire job, and
 
 Want one card before you print the deck? The [60-second room reset picker](/room-reset-picker/) asks for a room and your energy, then shows a 3-step reset with a bad-day version.
 
-## Free five or the $19 deck?
+## Free five or the $19 $12$19 deck?
 
-|  | Free 5 cards | ADHD Home Reset ($19) |
+|  | Free 5 cards | ADHD Home Reset ($19 $12$19) |
 | --- | --- | --- |
 | Cards | 5 | 20 core cards + 3 bonus cards |
 | Rooms | Kitchen, bathroom, clutter, motivation, recovery | Kitchen, laundry, bathroom, trash, clutter, mornings, evenings, plus motivation, time and bad days |
 | Guide | No | Yes: why routines fail, 5 levers, 6 room playbooks |
 | Bad-day version on every card | Yes | Yes |
-| Price | $0, direct PDF | $19 once, instant PDF, no subscription |
+| Price | $0, direct PDF | $19 $12$19 once, instant PDF, no subscription |
 
 30-day refund if the cards do not help: reply to your receipt.
 
@@ -316,11 +318,13 @@ No. The cards are written for brains that stall at boring multi-step tasks, lose
 
 ### Is it a subscription?
 
-No. You pay $19 once and the PDFs are yours. Print them as many times as you like. There is no account, no app and nothing that renews.
+No. You pay $19 $12$19 once and the PDFs are yours. Print them as many times as you like. There is no account, no app and nothing that renews.
 
 ## Ready for the full deck?
 
-$19 once. 20 core cards + 3 bonus cards + guide. Instant download. A4, US Letter and phone PDFs. 30-day refund.
+$19 $12$19 once. 20 core cards + 3 bonus cards + guide. Instant download. A4, US Letter and phone PDFs. 30-day refund.
+
+New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
 [Get the ADHD Home Reset](https://neurotidy.gumroad.com/l/adhd-home-reset?utm_source=site&utm_medium=product_page_end&utm_campaign=home_reset)
 

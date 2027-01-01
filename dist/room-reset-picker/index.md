@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/room-reset-picker/
 
 # Pick my next ADHD room reset card
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 Pick a room, then pick Low, Medium, or Stuck. In about 60 seconds you get a 3-step reset card for that pair, plus a bad-day line that still counts. Free, no signup, nothing saved. Share the link if you want the same card again later.
 
@@ -33,7 +33,7 @@ Print the card
 
 **Paid:** Neurotidy ADHD Home Reset ($19 printable 20-card kit). 20 core cards + 3 bonus cards, $19 once, 30-day refund.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 ## Sample cards you can read without tapping
 
@@ -135,7 +135,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 ---
 

@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/best-free-adhd-cleaning-tools/
 
 # Free ADHD cleaning apps and printables, compared
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **If you want something to print today:** Neurotidy has two printable options on this list. Both are below, with what each one is for.
 
@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/go/cmp-deck.html)
+[See the ADHD Home Reset](/go/buy)
 
 Short answer: for breaking any task into steps, goblin.tools Magic ToDo is the one most ADHD threads recommend. For a cleaning schedule that tracks itself, Tody or Sweepy, both free with paid extras. For someone to clean alongside, Focusmate gives three free sessions a week. For paper you can print without handing over an email, ADHD Printable and Neurotidy both give direct PDFs. Neurotidy ADHD Home Reset ($19 printable 20-card kit) is the paid printable on this list. Below is what each one actually does, what costs money, and where each falls short.
 
@@ -48,7 +48,7 @@ Most people end up with one of each kind rather than one perfect tool. A schedul
 
 **The printed bad-day card, if you want one:** the 5 free Neurotidy cards are a direct PDF with no email needed. If you want a card for every room, the ADHD Home Reset has 20 core cards + 3 bonus cards and a short guide, $19 once, with a 30-day refund.
 
-[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/cmp-deck.html).
+[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/buy).
 
 ## goblin.tools Magic ToDo
 
@@ -88,7 +88,7 @@ An ADHD blog that publishes a free cleaning checklist next to a guide on how to 
 
 ## Neurotidy
 
-Neurotidy makes printables and three small browser tools, all built on one rule: the first step is almost nothing, the time is honest, and every task has a bad-day version that still counts. The free part is the [one-page cleaning checklist](/free-adhd-cleaning-checklist/), the [weekly cleaning planner](/free-adhd-cleaning-planner/), [five task cards](/free-adhd-task-cards/), the [room reset timer](/adhd-room-reset-timer/), the [chore breakdown](/adhd-chore-breakdown/) and the [task card maker](/adhd-task-card-maker/). All PDFs are direct downloads and the tools need no account and save nothing. The one paid thing is the [ADHD Home Reset](/go/cmp-deck.html): 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
+Neurotidy makes printables and three small browser tools, all built on one rule: the first step is almost nothing, the time is honest, and every task has a bad-day version that still counts. The free part is the [one-page cleaning checklist](/free-adhd-cleaning-checklist/), the [weekly cleaning planner](/free-adhd-cleaning-planner/), [five task cards](/free-adhd-task-cards/), the [room reset timer](/adhd-room-reset-timer/), the [chore breakdown](/adhd-chore-breakdown/) and the [task card maker](/adhd-task-card-maker/). All PDFs are direct downloads and the tools need no account and save nothing. The one paid thing is the [ADHD Home Reset](/go/buy): 20 core cards + 3 bonus cards and a short guide, $19 once, 30-day refund.
 
 **Where it falls short:** it is a small, new site. There is no app, no reminders, no sync between people and no streaks. The chore breakdown only knows common home chores, about two dozen of them, so for anything outside the home Magic ToDo is the better pick.
 
@@ -124,7 +124,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 Or start free: [5 printable ADHD task cards, no email needed](/go/cmp-cards.html).
 

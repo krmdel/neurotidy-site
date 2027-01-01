@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/
 
 # Tody vs Sweepy vs printable cards for ADHD cleaning
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **If you want something to print today:** Neurotidy has two printable options. Both are below, with what each one is for.
 
@@ -16,7 +16,7 @@ By [Mara Ellery](/about/) · Last reviewed 28 December 2026
 
 **Paid:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. Printable A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/go/cmp-deck.html)
+[See the ADHD Home Reset](/go/buy)
 
 Short answer: Tody and Sweepy are cleaning schedule apps. They track what is due, send phone notifications, and put the paid extras behind a subscription. Printable ADHD task cards are the no-app path: zero-screen paper taped where the chore happens, with a bad-day version on every card. Neurotidy has 5 free cards, or the $19 kit with 20 core cards + 3 bonus cards, paid once. Below is a fair comparison of what each one is for.
 
@@ -42,7 +42,7 @@ If you want a wider list of free tools, [free ADHD cleaning apps and printables,
 
 **The no-app cards, if you want them:** the 5 free Neurotidy cards are a direct PDF with no email needed. If you want a card for every room, the ADHD Home Reset has 20 core cards + 3 bonus cards and a short guide, $19 once, with a 30-day refund.
 
-[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/cmp-deck.html).
+[Get the 5 free cards](/go/cmp-cards.html) or [see the ADHD Home Reset](/go/buy).
 
 ## Tody
 
@@ -60,7 +60,7 @@ Sweepy turns chores into points and can split a daily list across a household. T
 
 A printable task card is a small sheet taped where the chore happens. Dish card by the sink. Shower card on the mirror. You read one line and do one line. There is no account, no notification and no subscription. The [5 free ADHD task cards](/free-adhd-task-cards/) cover dishes, showers, doom piles, body doubling and bad days as a direct PDF.
 
-The paid [ADHD Home Reset](/go/cmp-deck.html) is 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. US Letter, A4 and phone PDFs. Every card has a bad-day version, so a low day still has a size of the job you can do. Print at home as many times as you want.
+The paid [ADHD Home Reset](/go/buy) is 20 core cards + 3 bonus cards and a short guide. $19 once, 30-day refund. US Letter, A4 and phone PDFs. Every card has a bad-day version, so a low day still has a size of the job you can do. Print at home as many times as you want.
 
 **Where it falls short:** paper does not remind you. If forgetting is the whole problem, Tody or Sweepy may still earn a place on your phone. Cards also do not split chores across a household automatically. If you want a one-page sheet instead of a deck, the [free cleaning checklist](/free-adhd-cleaning-checklist/) and [weekly planner](/free-adhd-cleaning-planner/) stay free.
 
@@ -94,7 +94,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 Or start free: [5 printable ADHD task cards, no email needed](/go/cmp-cards.html).
 
