@@ -126,6 +126,8 @@ export function analyzeHtml(html, url, ctx) {
     if (!/src=/.test(attrs) && /\bdata-download\b/.test(attrs)) continue;
     // First-touch UTM carry: sessionStorage only, no cookies. Marked data-utm so the audit can allow it.
     if (!/src=/.test(attrs) && /\bdata-utm\b/.test(attrs)) continue;
+    // Temporary New Year price: hides the $12 notice and restores $19 after data-ends. Marked data-ny-price.
+    if (!/src=/.test(attrs) && /\bdata-ny-price\b/.test(attrs)) continue;
     issues.push(issue("unexpected-script", attrs.trim().slice(0, 80)));
   }
   if (words < 150) issues.push(issue("nonjs-visible-words-low", `${words}`));

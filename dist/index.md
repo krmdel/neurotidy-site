@@ -10,7 +10,9 @@ Not willpower. Not shame. 5-minute resets and plain guides built from real ADHD 
 
 [Get the 5 free cards](/free-adhd-task-cards/)
 
-**$19 once:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.
+**$19 $12$19 once:** The ADHD Home Reset, 20 core cards + 3 bonus cards and a short guide. 30-day refund.
+
+New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
 [See the ADHD Home Reset](/go/home-deck.html)
 
@@ -24,7 +26,9 @@ Paid deck
 
 ## The ADHD Home Reset
 
-$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.
+$19 $12$19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. Printable A4, US Letter and phone PDFs. Kitchen, laundry, bathroom, trash, doom piles, mornings and evenings, each with a bad-day version.
+
+New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
 
 [See the ADHD Home Reset](/go/home-deck.html)
 

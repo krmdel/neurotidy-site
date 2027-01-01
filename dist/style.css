@@ -156,6 +156,14 @@ a.cite:hover{color:var(--accent)}
 .product-shot{margin:16px 0 22px;text-align:center}
 .product-shot img{width:100%;max-width:440px;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.08)}
 .product-shot figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.product-shot.wide img{max-width:720px}
+.ny-price-notice{font-size:14px;font-weight:700;line-height:1.4;margin:8px 0;color:var(--ink)}
+.ny-price s{color:var(--muted);font-weight:600;margin-right:.25em}
+.button .ny-price s{color:inherit;opacity:.75}
+.ny-price-regular{display:none}
+.ny-price-ended .ny-price-sale{display:none}
+.ny-price-ended .ny-price-regular{display:inline}
+.ny-price-notice[hidden]{display:none}
 .product-shots{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .product-shots figure{flex:1 1 260px;max-width:340px;margin:0}
 .refund-line{font-size:15px;color:var(--muted);margin-top:4px}

@@ -62,6 +62,16 @@
       "permanent": false
     },
     {
+      "source": "/go/buy",
+      "destination": "/go/buy.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/buy/",
+      "destination": "/go/buy.html",
+      "permanent": false
+    },
+    {
       "source": "/go/ig-bio",
       "destination": "/go/ig-bio.html",
       "permanent": false

@@ -110,7 +110,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 ## Get the free printable ADHD task cards
 

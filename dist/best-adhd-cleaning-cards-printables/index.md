@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/best-adhd-cleaning-cards-printables/
 
 # Best printable ADHD cleaning cards and printables, compared
 
-By [Mara Ellery](/about/) · Last reviewed 25 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **If you want something to print today:** Neurotidy has two printable options on this list. Both are below, with what each one is for.
 
@@ -103,7 +103,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 Or start free: [5 printable ADHD task cards, no email needed](/go/cmp-cards.html).
 

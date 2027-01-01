@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/tody-vs-sweepy-vs-printable-cards-adhd/
 
 # Tody vs Sweepy vs printable cards for ADHD cleaning
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **If you want something to print today:** Neurotidy has two printable options. Both are below, with what each one is for.
 
@@ -94,7 +94,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 Or start free: [5 printable ADHD task cards, no email needed](/go/cmp-cards.html).
 

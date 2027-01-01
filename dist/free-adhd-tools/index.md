@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/free-adhd-tools/
 
 # Free ADHD cleaning tools
 
-By [Mara Ellery](/about/) · Last reviewed 28 December 2026
+By [Mara Ellery](/about/) · Last reviewed 1 January 2027
 
 **Two ways to start from this page:** use the free tools below, or print a card for every room.
 
@@ -58,7 +58,7 @@ Paid deck
 
 $19 once. 20 core cards + 3 bonus cards + guide. 30-day refund. A4, US Letter and phone PDFs.
 
-[See the ADHD Home Reset](/adhd-home-reset/)
+[See the ADHD Home Reset](/go/buy)
 
 ---
 
