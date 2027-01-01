@@ -112,6 +112,16 @@
       "permanent": false
     },
     {
+      "source": "/go/pin",
+      "destination": "/go/pin.html",
+      "permanent": false
+    },
+    {
+      "source": "/go/pin/",
+      "destination": "/go/pin.html",
+      "permanent": false
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
