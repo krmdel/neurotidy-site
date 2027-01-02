@@ -6,7 +6,7 @@ Canonical URL: https://neurotidy.co/free-adhd-cleaning-planner/
 
 # Free printable ADHD cleaning planner
 
-By [Mara Ellery](/about/) · Last reviewed 1 January 2027
+By [Mara Ellery](/about/) · Last reviewed 2 January 2027
 
 **Two ways to start from this page:** print the free planner, or get a card for every room.
 

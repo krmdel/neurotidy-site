@@ -167,7 +167,7 @@ export const emailSlot = (where) => `<div class="email-slot" data-slot="esp-form
 
 // The MailerLite signup form that replaces a hidden slot once cfg.email_capture.mailerlite_form_action is set
 // (build.mjs applyEmailCapture). Optional: it sits under the direct PDF links, never in front of them.
-// With JS it posts in the background and says so in a live region; without JS it is a plain form POST.
+// With JS it posts in the background, reads MailerLite's JSON answer, and says so in a live region; without JS it is a plain form POST.
 // Copy: the 7-day planner offer from clients/neurotidy/projects/2026-10-05_email-7day-planner-sequence.md.
 export const emailForm = (action, where) => {
   const id = `signup-email-${where}`;
@@ -191,7 +191,7 @@ export const emailForm = (action, where) => {
 <p class="small">Optional: the PDF above stays a direct download. We use your email for these emails and the occasional new card, nothing else. MailerLite stores it for us. <a href="/privacy/">Privacy</a>.</p>
 <p class="signup-status" role="status" aria-live="polite"></p>
 </form>
-<script data-signup>(function(){var f=document.querySelector('form[data-where="${attr(where)}"]');if(!f||!window.fetch||!window.URLSearchParams)return;f.addEventListener("submit",function(e){e.preventDefault();var s=f.querySelector(".signup-status"),b=f.querySelector("button");b.disabled=true;s.textContent="Sending...";fetch(f.action,{method:"POST",mode:"no-cors",body:new URLSearchParams(new FormData(f))}).then(function(){f.reset();b.disabled=false;s.textContent="Check your inbox. The first one is on its way.";}).catch(function(){b.disabled=false;s.textContent="That did not go through. Try again, or use the PDF link above.";});});})();</script>`;
+<script data-signup>(function(){var f=document.querySelector('form[data-where="${attr(where)}"]');if(!f||!window.fetch||!window.URLSearchParams)return;var OK="Check your inbox and confirm your email. The first card tip comes right after.";var ERR="That did not go through. Check the email address and try again.";f.addEventListener("submit",function(e){e.preventDefault();var s=f.querySelector(".signup-status"),b=f.querySelector("button");b.disabled=true;s.textContent="Sending...";fetch(f.action,{method:"POST",body:new URLSearchParams(new FormData(f))}).then(function(r){return r.json()}).then(function(data){b.disabled=false;if(data&&data.success===true){f.reset();s.textContent=OK}else{s.textContent=ERR}}).catch(function(){b.disabled=false;s.textContent=ERR})})})();</script>`;
 };
 
 const ctaFree = (cfg) => `<aside class="cta" id="free"><h2>Get the free printable ADHD task cards</h2>
