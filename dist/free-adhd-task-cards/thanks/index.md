@@ -8,6 +8,14 @@ Canonical URL: https://neurotidy.co/free-adhd-task-cards/thanks/
 
 The free ADHD task cards PDF is yours. It is a direct file, with no email and no checkout. If it did not open on its own, tap the button. Then print one card and put it where the task happens.
 
+**Want a card for every room?** The 5 free cards are a sample of the ADHD Home Reset: 20 core cards + 3 bonus cards and a short guide, for the kitchen, laundry, bathroom, doom piles, mornings and evenings. $19 $12$19 once, no subscription.
+
+New Year price: $12 until Jan 2, 11:59 PM ET, then $19.
+
+[See the ADHD Home Reset](/go/cards-thanks.html)
+
+US Letter, A4, and phone PDFs. Instant download. 30-day refund if the cards do not help: reply to your receipt.
+
 ![The 5 Free ADHD Task Cards: Dish Rescue and a second card on a desk, labeled free printable PDF]()
 
 *The free cards, printed and ready to tape where the task happens.*
